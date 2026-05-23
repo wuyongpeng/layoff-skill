@@ -1,0 +1,12 @@
+industry_code,industry_name,ai_impact_score,automation_risk,job_growth_trend,notes
+office_administrative,办公与行政支持,8.8,very_high,declining,RPA和OCR技术成熟大量办公工作被自动化
+finance_accounting,财务与会计,7.8,high,declining,财务软件和AI自动化基础会计工作
+customer_service_sales,客户服务与销售,8.5,very_high,declining,AI客服和自动化销售快速普及
+content_media,内容与媒体,7.5,high,declining,AI生成内容快速发展基础编辑工作被替代
+information_technology,信息技术,6.5,medium,stable,AI辅助编程和测试但高级岗位需求增加
+marketing_operations,市场营销与运营,6.5,medium,stable,执行层工作部分自动化策略和创意仍需人工
+hr_legal,人力资源与法律,6.0,medium,stable,流程性工作可自动化但判断仍需人工
+education_training,教育与培训,5.0,low,growing,AI辅助教学但难以完全替代
+retail_ecommerce,零售与电商,6.5,medium,declining,自动化和无人化趋势明显但体验仍需人工
+product_design,产品与设计,5.5,low,stable,AI辅助设计但创意和用户洞察难以替代
+default,通用行业,6.0,medium,stable,通用评估

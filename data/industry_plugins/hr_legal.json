@@ -1,0 +1,188 @@
+{
+  "category_name": "人力资源与法律",
+  "category_code": "hr_legal",
+  "description": "包含招聘专员、人事专员、薪酬福利专员、法律助理、合规专员、行政人事等岗位",
+  "ai_impact": {
+    "overall_risk": "medium_high",
+    "risk_score": 6.0,
+    "trend": "steady",
+    "time_window": "3-5 years",
+    "description": "流程性工作可自动化，但人际互动、专业判断和战略决策仍需人工"
+  },
+  "employment_data": {
+    "total_workers": "约800万",
+    "salary_range": "5000-25000元/月",
+    "education_requirement": "大专及以上，法律岗位需要法律背景",
+    "age_distribution": "主要集中在25-50岁"
+  },
+  "roles": [
+    {
+      "role": "招聘专员",
+      "risk_level": "high",
+      "automation_percentage": 65,
+      "employment": "约200万",
+      "salary_range": "6000-15000元/月",
+      "key_factors": [
+        "AI 简历筛选和候选人匹配工具普及",
+        "初筛和约面可自动化",
+        "但面试和候选人体验需要人工",
+        "向人才发展和雇主品牌方向转型"
+      ]
+    },
+    {
+      "role": "人事专员",
+      "risk_level": "high",
+      "automation_percentage": 70,
+      "employment": "约250万",
+      "salary_range": "5000-12000元/月",
+      "key_factors": [
+        "HRIS 系统自动化程度高",
+        "考勤、入离职手续可自动化",
+        "但员工关系和沟通需要人工",
+        "向 HRBP 和人才发展方向转型"
+      ]
+    },
+    {
+      "role": "薪酬福利专员",
+      "risk_level": "high",
+      "automation_percentage": 75,
+      "employment": "约100万",
+      "salary_range": "7000-18000元/月",
+      "key_factors": [
+        "薪酬计算和社保申报可自动化",
+        "但薪酬设计和激励方案需要专业知识",
+        "向薪酬设计和人力资源分析转型"
+      ]
+    },
+    {
+      "role": "法律助理",
+      "risk_level": "medium_high",
+      "automation_percentage": 60,
+      "employment": "约100万",
+      "salary_range": "6000-15000元/月",
+      "key_factors": [
+        "AI 法律研究和文档生成工具普及",
+        "合同审查和案例检索可辅助自动化",
+        "但法律分析和谈判需要人工",
+        "向律师和法律顾问方向发展"
+      ]
+    },
+    {
+      "role": "合规专员",
+      "risk_level": "medium",
+      "automation_percentage": 50,
+      "employment": "约100万",
+      "salary_range": "8000-20000元/月",
+      "key_factors": [
+        "合规监控工具普及",
+        "但政策解读和风险判断需要专业知识",
+        "向合规管理和风险控制方向发展"
+      ]
+    },
+    {
+      "role": "行政人事",
+      "risk_level": "high",
+      "automation_percentage": 70,
+      "employment": "约50万",
+      "salary_range": "5000-12000元/月",
+      "key_factors": [
+        "行政流程可自动化",
+        "但人际协调和资源管理需要人工",
+        "向行政管理和运营方向转型"
+      ]
+    }
+  ],
+  "transition_opportunities": [
+    {
+      "direction": "HRBP（人力资源业务伙伴）",
+      "applicable_roles": ["招聘专员", "人事专员", "薪酬福利专员"],
+      "demand": "high",
+      "learning_curve": "high",
+      "description": "从事务性工作转向战略伙伴，支持业务发展"
+    },
+    {
+      "direction": "人才发展专家",
+      "applicable_roles": ["招聘专员", "人事专员"],
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "专注人才培养、继任计划和组织发展"
+    },
+    {
+      "direction": "薪酬设计师/激励专家",
+      "applicable_roles": ["薪酬福利专员", "人事专员"],
+      "demand": "medium",
+      "learning_curve": "high",
+      "description": "设计薪酬体系和激励方案"
+    },
+    {
+      "direction": "人力资源数据分析师",
+      "applicable_roles": ["人事专员", "薪酬福利专员", "招聘专员"],
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "分析人力资源数据，支持决策"
+    },
+    {
+      "direction": "法律顾问/律师",
+      "applicable_roles": ["法律助理", "合规专员"],
+      "demand": "medium",
+      "learning_curve": "high",
+      "description": "考取律师资格，成为专业法律顾问"
+    },
+    {
+      "direction": "合规管理专家",
+      "applicable_roles": ["合规专员", "法律助理"],
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "建立和管理企业合规体系"
+    }
+  ],
+  "industry_resources": [
+    {
+      "name": "SHRM 人力资源认证",
+      "url": "https://www.shrm.org",
+      "type": "certification",
+      "description": "国际人力资源管理协会认证"
+    },
+    {
+      "name": "法律职业资格考试",
+      "url": "http://www.moj.gov.cn",
+      "type": "certification",
+      "description": "中国法律职业资格考试（原司法考试）"
+    },
+    {
+      "name": "人力资源数据分析课程",
+      "url": "https://www.coursera.org",
+      "type": "course",
+      "description": "学习 HR Analytics 和数据分析工具"
+    },
+    {
+      "name": "OD 组织发展课程",
+      "url": "https://www.linkedin.com/learning",
+      "type": "course",
+      "description": "学习组织发展和人才发展方法论"
+    }
+  ],
+  "success_stories": [
+    {
+      "role": "招聘专员",
+      "background": "4年招聘经验，本科学历",
+      "transition_path": "学习 OD 和业务知识 → HRBP",
+      "timeline": "18个月",
+      "outcome": "月薪从 10000 涨到 18000，成为业务伙伴"
+    },
+    {
+      "role": "人事专员",
+      "background": "5年人事经验，大专学历",
+      "transition_path": "学习数据分析 → 人力资源数据分析师",
+      "timeline": "12个月",
+      "outcome": "月薪从 8000 涨到 15000，参与战略决策"
+    },
+    {
+      "role": "法律助理",
+      "background": "3年法律助理经验，本科法律专业",
+      "transition_path": "考取法律职业资格 → 企业法律顾问",
+      "timeline": "24个月",
+      "outcome": "月薪从 9000 涨到 18000，成为专业顾问"
+    }
+  ]
+}

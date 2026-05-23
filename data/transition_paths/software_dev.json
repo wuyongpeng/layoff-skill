@@ -1,0 +1,405 @@
+{
+  "role_category": "软件开发",
+  "role_code": "software_dev",
+  "common_titles": ["软件工程师", "后端开发", "全栈开发", "开发工程师"],
+  "paths": [
+    {
+      "path_id": "sd_to_ai_dev",
+      "path_name": "AI 应用开发工程师",
+      "path_type": "skill_recombination",
+      "recommendation_score": 9.0,
+      "learning_duration": "6 months",
+      "difficulty": "medium",
+      "market_demand": "very_high",
+      "salary_range": {
+        "min": 15000,
+        "max": 40000,
+        "currency": "CNY",
+        "period": "monthly"
+      },
+      "description": "将现有开发技能与 AI 能力结合，开发 AI 驱动的应用和服务",
+      "transferable_skills": [
+        {
+          "skill": "编程能力",
+          "match_percentage": 95,
+          "how_to_transfer": "直接应用于 AI 模型集成和应用开发"
+        },
+        {
+          "skill": "系统设计",
+          "match_percentage": 85,
+          "how_to_transfer": "用于设计 AI 应用架构"
+        },
+        {
+          "skill": "API 开发",
+          "match_percentage": 90,
+          "how_to_transfer": "用于开发 AI 服务接口"
+        },
+        {
+          "skill": "数据库操作",
+          "match_percentage": 80,
+          "how_to_transfer": "用于管理训练数据和结果"
+        }
+      ],
+      "skill_gaps": [
+        {
+          "skill": "机器学习基础",
+          "importance": "high",
+          "learning_difficulty": "medium",
+          "estimated_time": "2 months",
+          "learning_methods": ["在线课程", "实战项目"]
+        },
+        {
+          "skill": "深度学习框架",
+          "importance": "high",
+          "learning_difficulty": "medium",
+          "estimated_time": "2 months",
+          "learning_methods": ["PyTorch/TensorFlow 教程", "项目实践"]
+        },
+        {
+          "skill": "AI 模型部署",
+          "importance": "high",
+          "learning_difficulty": "low",
+          "estimated_time": "1 month",
+          "learning_methods": ["实操教程"]
+        }
+      ],
+      "learning_path": {
+        "phases": [
+          {
+            "phase_number": 1,
+            "phase_name": "AI 基础",
+            "duration": "2 months",
+            "goals": ["掌握 Python", "理解机器学习基本概念"],
+            "content": [
+              {
+                "topic": "Python 编程",
+                "resources": [
+                  {
+                    "name": "Python for Data Science",
+                    "type": "course",
+                    "url": "https://www.coursera.org/learn/python-for-applied-data-science-ai",
+                    "price": 0,
+                    "duration": "40 hours"
+                  }
+                ]
+              },
+              {
+                "topic": "机器学习入门",
+                "resources": [
+                  {
+                    "name": "吴恩达机器学习课程",
+                    "type": "course",
+                    "url": "https://www.coursera.org/learn/machine-learning",
+                    "price": 0,
+                    "duration": "60 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "完成 5 个 Python 练习项目",
+              "理解监督学习和非监督学习",
+              "实现简单的线性回归模型"
+            ]
+          },
+          {
+            "phase_number": 2,
+            "phase_name": "深度学习实践",
+            "duration": "2 months",
+            "goals": ["掌握深度学习框架", "完成实战项目"],
+            "content": [
+              {
+                "topic": "PyTorch/TensorFlow",
+                "resources": [
+                  {
+                    "name": "PyTorch 官方教程",
+                    "type": "tutorial",
+                    "url": "https://pytorch.org/tutorials/",
+                    "price": 0,
+                    "duration": "40 hours"
+                  }
+                ]
+              },
+              {
+                "topic": "实战项目",
+                "resources": [
+                  {
+                    "name": "Kaggle 竞赛",
+                    "type": "competition",
+                    "url": "https://www.kaggle.com",
+                    "price": 0,
+                    "duration": "60 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "完成图像分类项目",
+              "完成文本分类项目",
+              "参加 1 个 Kaggle 竞赛"
+            ]
+          },
+          {
+            "phase_number": 3,
+            "phase_name": "AI 应用开发",
+            "duration": "2 months",
+            "goals": ["学习模型部署", "构建完整 AI 应用"],
+            "content": [
+              {
+                "topic": "模型部署",
+                "resources": [
+                  {
+                    "name": "FastAPI + Docker 部署",
+                    "type": "tutorial",
+                    "url": "https://fastapi.tiangolo.com",
+                    "price": 0,
+                    "duration": "20 hours"
+                  }
+                ]
+              },
+              {
+                "topic": "完整项目",
+                "resources": [
+                  {
+                    "name": "构建 AI 聊天机器人",
+                    "type": "project",
+                    "url": null,
+                    "price": 0,
+                    "duration": "60 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "部署 1 个 AI 模型到云端",
+              "完成 1 个端到端 AI 应用",
+              "建立 GitHub 作品集"
+            ]
+          }
+        ]
+      },
+      "transition_income_sources": [
+        {
+          "type": "stepping_stone_job",
+          "description": "继续做开发工作，业余学习 AI",
+          "expected_income": "10000-20000元/月",
+          "time_commitment": "全职工作 + 每天 2-3 小时学习"
+        },
+        {
+          "type": "freelance",
+          "description": "接 AI 相关外包项目",
+          "expected_income": "5000-15000元/项目",
+          "time_commitment": "兼职"
+        }
+      ],
+      "job_search_strategy": [
+        "突出编程能力和快速学习能力",
+        "建立 GitHub 作品集，展示 AI 项目",
+        "关注 AI 创业公司和大厂 AI 部门",
+        "参加 AI 黑客松和竞赛",
+        "在简历中强调'从传统开发到 AI 开发的转型'",
+        "准备技术面试：算法 + 机器学习基础"
+      ],
+      "success_cases": [
+        {
+          "background": "5年后端开发经验，本科计算机专业",
+          "transition_path": "自学机器学习 → 参加 Kaggle 竞赛 → 加入 AI 创业公司",
+          "timeline": "6个月",
+          "key_decisions": [
+            "每天下班后学习 3 小时",
+            "周末参加 AI Meetup 拓展人脉",
+            "在 GitHub 上开源 AI 项目"
+          ],
+          "outcome": "加入 AI 创业公司，月薪从 18000 涨到 25000，工作更有挑战性"
+        }
+      ],
+      "risks": [
+        {
+          "risk": "AI 领域竞争激烈",
+          "probability": "high",
+          "impact": "medium",
+          "mitigation": "专注于特定垂直领域（如医疗 AI、金融 AI），成为领域专家"
+        },
+        {
+          "risk": "需要持续学习新技术",
+          "probability": "high",
+          "impact": "low",
+          "mitigation": "建立学习习惯，关注行业动态"
+        }
+      ],
+      "weight_adjustments": {
+        "age_20_30": 1.3,
+        "age_31_40": 1.0,
+        "age_41_50": 0.7,
+        "age_50_plus": 0.4,
+        "financial_buffer_0_3": 0.8,
+        "financial_buffer_4_12": 1.0,
+        "financial_buffer_13_plus": 1.2
+      }
+    },
+    {
+      "path_id": "sd_to_fullstack",
+      "path_name": "全栈工程师",
+      "path_type": "adjacent_upgrade",
+      "recommendation_score": 8.5,
+      "learning_duration": "4 months",
+      "difficulty": "low",
+      "market_demand": "high",
+      "salary_range": {
+        "min": 12000,
+        "max": 30000,
+        "currency": "CNY",
+        "period": "monthly"
+      },
+      "description": "扩展技能栈，掌握前端和后端技术，成为全栈开发者",
+      "transferable_skills": [
+        {
+          "skill": "后端开发",
+          "match_percentage": 100,
+          "how_to_transfer": "直接应用"
+        },
+        {
+          "skill": "数据库设计",
+          "match_percentage": 100,
+          "how_to_transfer": "直接应用"
+        },
+        {
+          "skill": "API 设计",
+          "match_percentage": 95,
+          "how_to_transfer": "用于前后端交互"
+        }
+      ],
+      "skill_gaps": [
+        {
+          "skill": "前端框架（React/Vue）",
+          "importance": "high",
+          "learning_difficulty": "medium",
+          "estimated_time": "2 months",
+          "learning_methods": ["官方文档", "实战项目"]
+        },
+        {
+          "skill": "前端工程化",
+          "importance": "medium",
+          "learning_difficulty": "low",
+          "estimated_time": "1 month",
+          "learning_methods": ["实践"]
+        }
+      ],
+      "learning_path": {
+        "phases": [
+          {
+            "phase_number": 1,
+            "phase_name": "前端基础",
+            "duration": "1.5 months",
+            "goals": ["掌握 HTML/CSS/JavaScript", "理解前端工程化"],
+            "content": [
+              {
+                "topic": "现代 JavaScript",
+                "resources": [
+                  {
+                    "name": "JavaScript 高级程序设计",
+                    "type": "book",
+                    "url": "https://book.douban.com",
+                    "price": 99,
+                    "duration": "40 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "完成 5 个纯 JS 项目",
+              "理解 ES6+ 特性"
+            ]
+          },
+          {
+            "phase_number": 2,
+            "phase_name": "前端框架",
+            "duration": "1.5 months",
+            "goals": ["掌握 React 或 Vue"],
+            "content": [
+              {
+                "topic": "React 开发",
+                "resources": [
+                  {
+                    "name": "React 官方教程",
+                    "type": "tutorial",
+                    "url": "https://react.dev",
+                    "price": 0,
+                    "duration": "30 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "完成 3 个 React 项目",
+              "理解组件化开发"
+            ]
+          },
+          {
+            "phase_number": 3,
+            "phase_name": "全栈项目",
+            "duration": "1 month",
+            "goals": ["完成端到端项目"],
+            "content": [
+              {
+                "topic": "全栈应用",
+                "resources": [
+                  {
+                    "name": "构建全栈博客系统",
+                    "type": "project",
+                    "url": null,
+                    "price": 0,
+                    "duration": "40 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "完成 1 个全栈项目",
+              "部署到云端"
+            ]
+          }
+        ]
+      },
+      "transition_income_sources": [
+        {
+          "type": "current_job",
+          "description": "继续做后端开发，业余学习前端",
+          "expected_income": "10000-20000元/月",
+          "time_commitment": "全职工作 + 业余学习"
+        }
+      ],
+      "job_search_strategy": [
+        "突出快速学习能力和技术广度",
+        "展示全栈项目作品集",
+        "关注创业公司和中小型团队",
+        "在简历中强调'一人可以完成端到端开发'"
+      ],
+      "success_cases": [
+        {
+          "background": "3年后端开发经验",
+          "transition_path": "自学前端 → 内部转岗全栈",
+          "timeline": "4个月",
+          "outcome": "月薪从 15000 涨到 20000"
+        }
+      ],
+      "risks": [
+        {
+          "risk": "技术广度 vs 深度的平衡",
+          "probability": "medium",
+          "impact": "low",
+          "mitigation": "保持后端优势，前端达到可用水平即可"
+        }
+      ],
+      "weight_adjustments": {
+        "age_20_30": 1.2,
+        "age_31_40": 1.0,
+        "age_41_50": 0.8,
+        "age_50_plus": 0.5,
+        "financial_buffer_0_3": 0.9,
+        "financial_buffer_4_12": 1.0,
+        "financial_buffer_13_plus": 1.1
+      }
+    }
+  ]
+}

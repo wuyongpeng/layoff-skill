@@ -1,0 +1,179 @@
+{
+  "category_name": "客户服务与销售",
+  "category_code": "customer_service_sales",
+  "description": "包含在线客服、电话客服、呼叫中心、电话销售、零售销售等岗位",
+  "ai_impact": {
+    "overall_risk": "very_high",
+    "risk_score": 8.5,
+    "trend": "accelerating",
+    "time_window": "1-2 years",
+    "description": "AI 客服和自动化销售快速普及，标准化对话和销售流程大量被替代"
+  },
+  "employment_data": {
+    "total_workers": "约3000万",
+    "salary_range": "4000-15000元/月",
+    "education_requirement": "高中及以上",
+    "age_distribution": "主要集中在20-40岁"
+  },
+  "roles": [
+    {
+      "role": "在线客服",
+      "risk_level": "very_high",
+      "automation_percentage": 85,
+      "employment": "约800万",
+      "salary_range": "4000-8000元/月",
+      "key_factors": [
+        "文本对话更易自动化",
+        "智能客服机器人已广泛部署",
+        "人工客服主要处理升级问题"
+      ]
+    },
+    {
+      "role": "电话客服",
+      "risk_level": "very_high",
+      "automation_percentage": 80,
+      "employment": "约500万",
+      "salary_range": "4000-8000元/月",
+      "key_factors": [
+        "语音识别和自然语言处理技术成熟",
+        "AI 客服可 24/7 工作且成本更低",
+        "仅复杂问题和情绪安抚仍需人工"
+      ]
+    },
+    {
+      "role": "呼叫中心专员",
+      "risk_level": "very_high",
+      "automation_percentage": 80,
+      "employment": "约300万",
+      "salary_range": "4000-9000元/月",
+      "key_factors": [
+        "外呼机器人普及",
+        "AI 可自动筛选和跟进客户",
+        "但高价值客户仍需人工服务"
+      ]
+    },
+    {
+      "role": "电话销售/电销",
+      "risk_level": "very_high",
+      "automation_percentage": 75,
+      "employment": "约1000万",
+      "salary_range": "5000-15000元/月（含提成）",
+      "key_factors": [
+        "AI 外呼系统成熟",
+        "标准化销售话术易被替代",
+        "但复杂产品销售仍需人工"
+      ]
+    },
+    {
+      "role": "零售销售员",
+      "risk_level": "high",
+      "automation_percentage": 60,
+      "employment": "约300万",
+      "salary_range": "4000-10000元/月",
+      "key_factors": [
+        "自助结账和无人店普及",
+        "但体验和咨询仍需人工",
+        "向顾问式销售转型"
+      ]
+    },
+    {
+      "role": "客户支持专员",
+      "risk_level": "high",
+      "automation_percentage": 65,
+      "employment": "约100万",
+      "salary_range": "5000-12000元/月",
+      "key_factors": [
+        "AI 可处理常见问题",
+        "但技术支持和问题解决需要人工",
+        "向客户成功方向演进"
+      ]
+    }
+  ],
+  "transition_opportunities": [
+    {
+      "direction": "AI 训练师/数据标注师",
+      "applicable_roles": ["在线客服", "电话客服", "呼叫中心专员"],
+      "demand": "very_high",
+      "learning_curve": "low",
+      "description": "训练和优化 AI 客服系统，标注对话数据，改进 AI 响应质量"
+    },
+    {
+      "direction": "客户成功经理",
+      "applicable_roles": ["客户支持专员", "在线客服", "电话客服"],
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "从被动响应转向主动服务，帮助客户成功使用产品"
+    },
+    {
+      "direction": "大客户销售/客户经理",
+      "applicable_roles": ["电话销售", "零售销售员", "客户支持专员"],
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "从标准化销售转向顾问式销售，服务高价值客户"
+    },
+    {
+      "direction": "销售运营/销售分析",
+      "applicable_roles": ["电话销售", "呼叫中心专员"],
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "分析销售数据，优化销售流程和策略"
+    },
+    {
+      "direction": "用户体验研究员",
+      "applicable_roles": ["客户支持专员", "在线客服"],
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "利用客服经验，研究用户需求和痛点"
+    },
+    {
+      "direction": "社群运营/用户运营",
+      "applicable_roles": ["在线客服", "客户支持专员"],
+      "demand": "high",
+      "learning_curve": "low",
+      "description": "管理用户社群，提升用户活跃度和忠诚度"
+    }
+  ],
+  "industry_resources": [
+    {
+      "name": "客户成功管理课程",
+      "url": "https://www.coursera.org",
+      "type": "course",
+      "description": "学习客户成功方法论和最佳实践"
+    },
+    {
+      "name": "销售技巧培训",
+      "url": "https://www.linkedin.com/learning",
+      "type": "training",
+      "description": "LinkedIn Learning 销售课程"
+    },
+    {
+      "name": "数据标注平台",
+      "url": "https://www.appen.com.cn",
+      "type": "platform",
+      "description": "Appen、龙猫数据等平台，可兼职做数据标注"
+    }
+  ],
+  "success_stories": [
+    {
+      "role": "在线客服",
+      "background": "3年电商客服经验，大专学历",
+      "transition_path": "兼职数据标注 → 全职 AI 训练师",
+      "timeline": "3个月",
+      "outcome": "月薪从 5000 涨到 8000，工作强度降低"
+    },
+    {
+      "role": "电话销售",
+      "background": "5年电销经验，本科学历",
+      "transition_path": "学习大客户销售 → 转岗客户经理",
+      "timeline": "6个月",
+      "outcome": "月薪从 8000 涨到 15000，工作更有成就感"
+    },
+    {
+      "role": "客户支持专员",
+      "background": "5年 SaaS 公司客服经验，本科学历",
+      "transition_path": "自学数据分析 → 内部转岗客户成功",
+      "timeline": "6个月",
+      "outcome": "月薪从 7000 涨到 12000"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "category_name": "财务与会计",
+  "category_code": "finance_accounting",
+  "description": "包含出纳、基础会计、应收应付会计、成本会计、税务会计、财务分析等岗位",
+  "ai_impact": {
+    "overall_risk": "high",
+    "risk_score": 7.8,
+    "trend": "accelerating",
+    "time_window": "2-3 years",
+    "description": "财务软件和 AI 自动化快速发展，基础会计工作大量被替代，但专业判断和战略财务仍需人工"
+  },
+  "employment_data": {
+    "total_workers": "约2000万",
+    "salary_range": "4000-20000元/月",
+    "education_requirement": "大专及以上，需要会计证书",
+    "age_distribution": "主要集中在25-50岁"
+  },
+  "roles": [
+    {
+      "role": "出纳",
+      "risk_level": "very_high",
+      "automation_percentage": 85,
+      "employment": "约300万",
+      "salary_range": "4000-7000元/月",
+      "key_factors": [
+        "电子支付和自动对账系统普及",
+        "现金业务大幅减少",
+        "基础出纳工作可完全自动化"
+      ]
+    },
+    {
+      "role": "基础会计/记账员",
+      "risk_level": "very_high",
+      "automation_percentage": 80,
+      "employment": "约800万",
+      "salary_range": "5000-10000元/月",
+      "key_factors": [
+        "智能记账软件普及",
+        "OCR 自动识别发票和凭证",
+        "AI 可自动生成会计分录"
+      ]
+    },
+    {
+      "role": "应收应付会计",
+      "risk_level": "high",
+      "automation_percentage": 75,
+      "employment": "约400万",
+      "salary_range": "6000-12000元/月",
+      "key_factors": [
+        "ERP 系统自动化程度高",
+        "但催款和供应商谈判仍需人工",
+        "向信用管理方向演进"
+      ]
+    },
+    {
+      "role": "成本会计",
+      "risk_level": "high",
+      "automation_percentage": 70,
+      "employment": "约300万",
+      "salary_range": "7000-15000元/月",
+      "key_factors": [
+        "成本核算可自动化",
+        "但成本分析和控制需要专业判断",
+        "向管理会计转型"
+      ]
+    },
+    {
+      "role": "税务会计",
+      "risk_level": "medium",
+      "automation_percentage": 60,
+      "employment": "约150万",
+      "salary_range": "8000-18000元/月",
+      "key_factors": [
+        "报税系统自动化",
+        "但税务筹划和合规需要专业知识",
+        "政策变化需要持续学习"
+      ]
+    },
+    {
+      "role": "财务分析师",
+      "risk_level": "medium",
+      "automation_percentage": 50,
+      "employment": "约50万",
+      "salary_range": "10000-25000元/月",
+      "key_factors": [
+        "AI 可生成基础报表",
+        "但战略分析和决策支持需要人工",
+        "向 FP&A 方向发展"
+      ]
+    }
+  ],
+  "transition_opportunities": [
+    {
+      "direction": "管理会计/财务BP",
+      "applicable_roles": ["成本会计", "财务分析师", "基础会计"],
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "从核算转向分析和决策支持，成为业务伙伴"
+    },
+    {
+      "direction": "税务筹划师",
+      "applicable_roles": ["税务会计", "基础会计"],
+      "demand": "high",
+      "learning_curve": "high",
+      "description": "深化税务专业能力，提供税务咨询和筹划服务"
+    },
+    {
+      "direction": "财务系统实施顾问",
+      "applicable_roles": ["基础会计", "应收应付会计", "成本会计"],
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "学习 ERP 和财务软件，成为实施和培训专家"
+    },
+    {
+      "direction": "内部审计/风险控制",
+      "applicable_roles": ["基础会计", "成本会计", "财务分析师"],
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "转向审计和风控领域，保障企业合规"
+    },
+    {
+      "direction": "数据分析师",
+      "applicable_roles": ["财务分析师", "成本会计"],
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "利用财务数据分析能力，转向更广泛的数据分析领域"
+    },
+    {
+      "direction": "财务咨询顾问",
+      "applicable_roles": ["财务分析师", "税务会计", "成本会计"],
+      "demand": "medium",
+      "learning_curve": "high",
+      "description": "为企业提供财务咨询和解决方案"
+    }
+  ],
+  "industry_resources": [
+    {
+      "name": "CMA 管理会计师认证",
+      "url": "https://www.imanet.org.cn",
+      "type": "certification",
+      "description": "国际管理会计师认证，提升战略财务能力"
+    },
+    {
+      "name": "CPA 注册会计师",
+      "url": "https://www.cicpa.org.cn",
+      "type": "certification",
+      "description": "中国注册会计师，财务领域最高认证"
+    },
+    {
+      "name": "财务数据分析课程",
+      "url": "https://www.coursera.org",
+      "type": "course",
+      "description": "学习 Python、SQL 等数据分析工具"
+    },
+    {
+      "name": "用友/金蝶培训",
+      "url": "https://www.yonyou.com",
+      "type": "training",
+      "description": "学习主流财务软件，成为实施顾问"
+    }
+  ],
+  "success_stories": [
+    {
+      "role": "基础会计",
+      "background": "5年记账经验，大专学历，有初级会计证",
+      "transition_path": "考取 CMA → 转岗管理会计",
+      "timeline": "18个月",
+      "outcome": "月薪从 6000 涨到 12000，工作更有价值感"
+    },
+    {
+      "role": "成本会计",
+      "background": "8年成本核算经验，本科学历",
+      "transition_path": "学习数据分析 → 转岗财务分析师",
+      "timeline": "12个月",
+      "outcome": "月薪从 9000 涨到 15000，参与战略决策"
+    }
+  ]
+}

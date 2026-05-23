@@ -1,0 +1,106 @@
+{
+  "industry_name": "数据录入/文员",
+  "industry_code": "data_entry",
+  "ai_impact": {
+    "overall_risk": "very_high",
+    "risk_score": 9.0,
+    "trend": "accelerating",
+    "time_window": "1-2 years",
+    "description": "RPA 和 OCR 技术成熟，数据录入工作大量被自动化，传统文员岗位急剧减少"
+  },
+  "affected_roles": [
+    {
+      "role": "数据录入员",
+      "risk_level": "very_high",
+      "automation_percentage": 95,
+      "key_factors": [
+        "OCR 识别准确率超过 99%",
+        "RPA 可自动完成重复性录入",
+        "仅需少量人工抽查"
+      ]
+    },
+    {
+      "role": "行政文员",
+      "risk_level": "very_high",
+      "automation_percentage": 85,
+      "key_factors": [
+        "文档处理、报表生成可自动化",
+        "AI 助手可处理日程安排、邮件回复",
+        "但人际协调仍需人工"
+      ]
+    },
+    {
+      "role": "档案管理员",
+      "risk_level": "high",
+      "automation_percentage": 80,
+      "key_factors": [
+        "电子档案系统普及",
+        "AI 可自动分类和检索",
+        "但敏感档案仍需人工管理"
+      ]
+    },
+    {
+      "role": "前台接待",
+      "risk_level": "high",
+      "automation_percentage": 70,
+      "key_factors": [
+        "智能前台系统普及",
+        "访客管理可自动化",
+        "但高端场所仍需人工接待"
+      ]
+    }
+  ],
+  "transition_opportunities": [
+    {
+      "direction": "数据分析师",
+      "demand": "very_high",
+      "learning_curve": "medium",
+      "description": "从数据录入转向数据分析，挖掘数据价值"
+    },
+    {
+      "direction": "RPA 开发/实施",
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "学习 RPA 工具（UiPath、Automation Anywhere），成为自动化专家"
+    },
+    {
+      "direction": "业务流程优化",
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "分析和优化业务流程，提升效率"
+    },
+    {
+      "direction": "行政主管/办公室主任",
+      "demand": "medium",
+      "learning_curve": "low",
+      "description": "向管理岗位发展，管理团队和资源"
+    },
+    {
+      "direction": "客户服务/客户成功",
+      "demand": "high",
+      "learning_curve": "low",
+      "description": "利用沟通能力转向客户服务"
+    }
+  ],
+  "industry_resources": [
+    {
+      "name": "RPA 培训课程",
+      "url": "https://www.uipath.com/zh/rpa/academy",
+      "type": "training",
+      "description": "UiPath 官方免费培训"
+    },
+    {
+      "name": "数据分析入门",
+      "url": "https://www.coursera.org",
+      "type": "course",
+      "description": "Coursera 数据分析课程"
+    }
+  ],
+  "employment_data": {
+    "total_workers": "约2000万",
+    "ai_impact_score": 9.0,
+    "salary_range": "3000-8000元/月",
+    "education_requirement": "高中/中专及以上",
+    "age_distribution": "主要集中在20-40岁"
+  }
+}

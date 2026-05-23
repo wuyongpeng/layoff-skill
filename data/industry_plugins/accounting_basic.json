@@ -1,0 +1,122 @@
+{
+  "industry_name": "基础会计/出纳",
+  "industry_code": "accounting_basic",
+  "ai_impact": {
+    "overall_risk": "very_high",
+    "risk_score": 8.0,
+    "trend": "accelerating",
+    "time_window": "2-3 years",
+    "description": "财务软件和 AI 自动化大量基础会计工作，但高级财务分析和战略规划仍需人工"
+  },
+  "affected_roles": [
+    {
+      "role": "出纳",
+      "risk_level": "very_high",
+      "automation_percentage": 90,
+      "key_factors": [
+        "电子支付和自动对账普及",
+        "银行流水自动导入和核对",
+        "仅需少量人工审核"
+      ]
+    },
+    {
+      "role": "基础会计/记账员",
+      "risk_level": "very_high",
+      "automation_percentage": 85,
+      "key_factors": [
+        "智能财务软件自动记账",
+        "发票识别和自动入账",
+        "AI 可自动生成报表"
+      ]
+    },
+    {
+      "role": "应收应付会计",
+      "risk_level": "high",
+      "automation_percentage": 75,
+      "key_factors": [
+        "自动催款和对账系统",
+        "AI 可预测现金流",
+        "但异常处理仍需人工"
+      ]
+    },
+    {
+      "role": "成本会计",
+      "risk_level": "medium",
+      "automation_percentage": 60,
+      "key_factors": [
+        "成本核算可自动化",
+        "但成本分析和优化需要人工",
+        "向管理会计方向演进"
+      ]
+    },
+    {
+      "role": "税务会计",
+      "risk_level": "medium",
+      "automation_percentage": 50,
+      "key_factors": [
+        "报税软件成熟",
+        "但税务筹划和合规需要专业判断",
+        "政策变化需要人工跟进"
+      ]
+    }
+  ],
+  "transition_opportunities": [
+    {
+      "direction": "财务分析师",
+      "demand": "very_high",
+      "learning_curve": "medium",
+      "description": "从记账转向分析，为管理层提供决策支持"
+    },
+    {
+      "direction": "管理会计",
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "参与预算、成本控制、绩效评估等管理工作"
+    },
+    {
+      "direction": "税务筹划师",
+      "demand": "high",
+      "learning_curve": "high",
+      "description": "专注税务优化和合规，需要考取税务师证书"
+    },
+    {
+      "direction": "审计师",
+      "demand": "high",
+      "learning_curve": "high",
+      "description": "转向内审或外审，需要考取 CPA 或 CIA"
+    },
+    {
+      "direction": "财务系统实施顾问",
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "帮助企业实施财务软件（SAP、Oracle、用友等）"
+    }
+  ],
+  "industry_resources": [
+    {
+      "name": "注册会计师考试",
+      "url": "http://www.cicpa.org.cn",
+      "type": "certification",
+      "description": "CPA 证书，行业金字招牌"
+    },
+    {
+      "name": "管理会计师认证",
+      "url": "http://www.chinacma.org",
+      "type": "certification",
+      "description": "CMA 证书，管理会计方向"
+    },
+    {
+      "name": "税务师考试",
+      "url": "http://www.cctaa.cn",
+      "type": "certification",
+      "description": "税务师证书，税务筹划必备"
+    }
+  ],
+  "employment_data": {
+    "total_workers": "约1500万",
+    "ai_impact_score": 8.0,
+    "salary_range": "4000-12000元/月",
+    "education_requirement": "大专及以上",
+    "age_distribution": "主要集中在25-45岁"
+  }
+}

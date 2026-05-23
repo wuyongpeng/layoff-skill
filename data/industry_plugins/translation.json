@@ -1,0 +1,116 @@
+{
+  "industry_name": "翻译/本地化",
+  "industry_code": "translation",
+  "ai_impact": {
+    "overall_risk": "very_high",
+    "risk_score": 8.5,
+    "trend": "accelerating",
+    "time_window": "1-2 years",
+    "description": "机器翻译技术快速发展，传统翻译岗位面临严重冲击，但高质量翻译和本地化仍需人工"
+  },
+  "affected_roles": [
+    {
+      "role": "通用文本翻译",
+      "risk_level": "very_high",
+      "automation_percentage": 85,
+      "key_factors": [
+        "神经机器翻译（NMT）已达到接近人类水平",
+        "GPT-4 等大模型翻译质量大幅提升",
+        "仅需人工审校和润色"
+      ]
+    },
+    {
+      "role": "技术文档翻译",
+      "risk_level": "high",
+      "automation_percentage": 75,
+      "key_factors": [
+        "术语库和翻译记忆库成熟",
+        "AI 可处理大部分标准化内容",
+        "但专业术语仍需人工把关"
+      ]
+    },
+    {
+      "role": "文学/创意翻译",
+      "risk_level": "medium",
+      "automation_percentage": 40,
+      "key_factors": [
+        "需要深度文化理解和创意",
+        "AI 难以把握语言的微妙之处",
+        "但 AI 可辅助初稿生成"
+      ]
+    },
+    {
+      "role": "本地化项目经理",
+      "risk_level": "low",
+      "automation_percentage": 30,
+      "key_factors": [
+        "需要跨文化沟通和项目管理",
+        "AI 可辅助但难以替代",
+        "向管理和战略方向演进"
+      ]
+    },
+    {
+      "role": "口译/同声传译",
+      "risk_level": "medium",
+      "automation_percentage": 50,
+      "key_factors": [
+        "实时语音翻译技术进步快",
+        "但高端会议和外交场合仍需人工",
+        "向专业化和高端化发展"
+      ]
+    }
+  ],
+  "transition_opportunities": [
+    {
+      "direction": "AI 翻译审校/后编辑",
+      "demand": "very_high",
+      "learning_curve": "low",
+      "description": "审校和优化 AI 翻译结果，确保质量和准确性"
+    },
+    {
+      "direction": "本地化项目管理",
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "管理多语言项目，协调翻译、审校、测试等环节"
+    },
+    {
+      "direction": "跨文化沟通顾问",
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "帮助企业理解目标市场文化，优化内容策略"
+    },
+    {
+      "direction": "AI 翻译训练师",
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "训练和优化 AI 翻译模型，提供领域专业数据"
+    },
+    {
+      "direction": "多语言内容运营",
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "管理多语言内容，优化全球化策略"
+    }
+  ],
+  "industry_resources": [
+    {
+      "name": "中国翻译协会",
+      "url": "http://www.tac-online.org.cn",
+      "type": "association",
+      "description": "行业协会，提供培训和认证"
+    },
+    {
+      "name": "全国翻译专业资格考试",
+      "url": "http://www.catti.net.cn",
+      "type": "certification",
+      "description": "CATTI 证书，行业认可度高"
+    }
+  ],
+  "employment_data": {
+    "total_workers": "约100万",
+    "ai_impact_score": 8.5,
+    "salary_range": "5000-20000元/月",
+    "education_requirement": "本科及以上",
+    "age_distribution": "主要集中在25-45岁"
+  }
+}

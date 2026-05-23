@@ -1,0 +1,187 @@
+{
+  "category_name": "教育与培训",
+  "category_code": "education_training",
+  "description": "包含在线教师、培训师、课程顾问、教学设计师、教务管理、学科辅导老师等岗位",
+  "ai_impact": {
+    "overall_risk": "medium",
+    "risk_score": 5.0,
+    "trend": "steady",
+    "time_window": "5-7 years",
+    "description": "AI 辅助教学快速发展，但个性化教学、情感支持和创造性教学难以替代"
+  },
+  "employment_data": {
+    "total_workers": "约2000万",
+    "salary_range": "5000-30000元/月",
+    "education_requirement": "本科及以上，需要教师资格证",
+    "age_distribution": "主要集中在25-55岁"
+  },
+  "roles": [
+    {
+      "role": "在线教师",
+      "risk_level": "medium",
+      "automation_percentage": 45,
+      "employment": "约500万",
+      "salary_range": "6000-20000元/月",
+      "key_factors": [
+        "AI 可辅助批改作业和答疑",
+        "录播课程可重复使用",
+        "但互动教学和个性化指导需要人工",
+        "向教学设计和课程开发方向发展"
+      ]
+    },
+    {
+      "role": "培训师",
+      "risk_level": "medium",
+      "automation_percentage": 40,
+      "employment": "约300万",
+      "salary_range": "8000-25000元/月",
+      "key_factors": [
+        "在线培训平台普及",
+        "但现场培训和互动体验难以替代",
+        "向培训设计和组织发展方向转型"
+      ]
+    },
+    {
+      "role": "课程顾问",
+      "risk_level": "medium_high",
+      "automation_percentage": 55,
+      "employment": "约400万",
+      "salary_range": "5000-15000元/月",
+      "key_factors": [
+        "AI 可推荐课程和学习路径",
+        "但深度咨询和情感连接需要人工",
+        "向教育咨询和学习顾问方向发展"
+      ]
+    },
+    {
+      "role": "教学设计师",
+      "risk_level": "low",
+      "automation_percentage": 30,
+      "employment": "约100万",
+      "salary_range": "8000-20000元/月",
+      "key_factors": [
+        "AI 可辅助内容生成",
+        "但教学设计和学习体验需要专业知识",
+        "需求持续增长"
+      ]
+    },
+    {
+      "role": "教务管理",
+      "risk_level": "high",
+      "automation_percentage": 70,
+      "employment": "约500万",
+      "salary_range": "5000-12000元/月",
+      "key_factors": [
+        "教务系统自动化程度高",
+        "排课、考务可自动化",
+        "但学生服务和协调需要人工",
+        "向学生服务和教育运营方向转型"
+      ]
+    },
+    {
+      "role": "学科辅导老师",
+      "risk_level": "medium",
+      "automation_percentage": 50,
+      "employment": "约200万",
+      "salary_range": "6000-18000元/月",
+      "key_factors": [
+        "AI 辅导工具普及",
+        "但个性化辅导和学习动机激发需要人工",
+        "向学习规划师方向发展"
+      ]
+    }
+  ],
+  "transition_opportunities": [
+    {
+      "direction": "教学设计师/课程开发",
+      "applicable_roles": ["在线教师", "培训师", "学科辅导老师"],
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "设计课程和学习体验，开发教学内容"
+    },
+    {
+      "direction": "教育科技产品经理",
+      "applicable_roles": ["在线教师", "教学设计师", "教务管理"],
+      "demand": "medium",
+      "learning_curve": "high",
+      "description": "设计和管理教育科技产品"
+    },
+    {
+      "direction": "学习体验设计师",
+      "applicable_roles": ["教学设计师", "在线教师", "培训师"],
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "设计学习体验和学习路径"
+    },
+    {
+      "direction": "企业培训顾问",
+      "applicable_roles": ["培训师", "在线教师"],
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "为企业提供培训咨询和解决方案"
+    },
+    {
+      "direction": "教育咨询师",
+      "applicable_roles": ["课程顾问", "在线教师", "学科辅导老师"],
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "提供教育规划和升学咨询"
+    },
+    {
+      "direction": "AI 教育内容审核/训练师",
+      "applicable_roles": ["在线教师", "学科辅导老师", "教学设计师"],
+      "demand": "high",
+      "learning_curve": "low",
+      "description": "审核和训练 AI 教育内容，确保质量"
+    }
+  ],
+  "industry_resources": [
+    {
+      "name": "教学设计课程",
+      "url": "https://www.coursera.org",
+      "type": "course",
+      "description": "学习 ADDIE、SAM 等教学设计模型"
+    },
+    {
+      "name": "教师资格证",
+      "url": "http://ntce.neea.edu.cn",
+      "type": "certification",
+      "description": "中国教师资格证考试"
+    },
+    {
+      "name": "ATD 培训认证",
+      "url": "https://www.td.org",
+      "type": "certification",
+      "description": "国际人才发展协会认证"
+    },
+    {
+      "name": "EdTech 教育科技课程",
+      "url": "https://www.edx.org",
+      "type": "course",
+      "description": "学习教育科技和在线教学方法"
+    }
+  ],
+  "success_stories": [
+    {
+      "role": "在线教师",
+      "background": "5年英语教学经验，本科学历",
+      "transition_path": "学习教学设计 → 课程开发经理",
+      "timeline": "12个月",
+      "outcome": "月薪从 12000 涨到 20000，工作更有创造性"
+    },
+    {
+      "role": "培训师",
+      "background": "8年企业培训经验，本科学历",
+      "transition_path": "学习产品知识 → 教育科技产品经理",
+      "timeline": "18个月",
+      "outcome": "月薪从 15000 涨到 25000，转型产品岗"
+    },
+    {
+      "role": "课程顾问",
+      "background": "4年课程销售经验，大专学历",
+      "transition_path": "考取生涯规划师 → 教育咨询师",
+      "timeline": "10个月",
+      "outcome": "月薪从 8000 涨到 15000，工作更有成就感"
+    }
+  ]
+}

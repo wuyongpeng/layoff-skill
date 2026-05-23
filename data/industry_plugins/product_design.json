@@ -1,0 +1,185 @@
+{
+  "category_name": "产品与设计",
+  "category_code": "product_design",
+  "description": "包含产品经理、UI/UX 设计师、平面设计师、交互设计师、产品运营、用户研究员等岗位",
+  "ai_impact": {
+    "overall_risk": "medium",
+    "risk_score": 5.5,
+    "trend": "mixed",
+    "time_window": "3-5 years",
+    "description": "AI 辅助设计和原型工具快速发展，但创意、用户洞察和战略决策难以替代"
+  },
+  "employment_data": {
+    "total_workers": "约300万",
+    "salary_range": "8000-40000元/月",
+    "education_requirement": "本科及以上",
+    "age_distribution": "主要集中在22-40岁"
+  },
+  "roles": [
+    {
+      "role": "产品经理（初级）",
+      "risk_level": "medium",
+      "automation_percentage": 40,
+      "employment": "约80万",
+      "salary_range": "10000-25000元/月",
+      "key_factors": [
+        "AI 可辅助需求分析和原型设计",
+        "但产品战略和用户洞察需要人工",
+        "向高级产品经理和产品总监方向发展"
+      ]
+    },
+    {
+      "role": "UI/UX 设计师",
+      "risk_level": "medium",
+      "automation_percentage": 50,
+      "employment": "约100万",
+      "salary_range": "8000-25000元/月",
+      "key_factors": [
+        "AI 设计工具可生成界面和组件",
+        "但用户体验和设计系统需要专业知识",
+        "向设计系统和体验设计方向发展"
+      ]
+    },
+    {
+      "role": "平面设计师",
+      "risk_level": "medium_high",
+      "automation_percentage": 60,
+      "employment": "约60万",
+      "salary_range": "6000-18000元/月",
+      "key_factors": [
+        "AI 可生成基础设计和素材",
+        "但品牌设计和创意仍需人工",
+        "向品牌设计和艺术指导方向转型"
+      ]
+    },
+    {
+      "role": "交互设计师",
+      "risk_level": "medium",
+      "automation_percentage": 45,
+      "employment": "约30万",
+      "salary_range": "10000-28000元/月",
+      "key_factors": [
+        "AI 可辅助原型设计",
+        "但交互逻辑和用户体验需要专业知识",
+        "需求持续增长"
+      ]
+    },
+    {
+      "role": "产品运营",
+      "risk_level": "medium",
+      "automation_percentage": 45,
+      "employment": "约20万",
+      "salary_range": "8000-20000元/月",
+      "key_factors": [
+        "数据分析和运营工具普及",
+        "但运营策略和用户增长需要人工",
+        "向增长产品经理方向发展"
+      ]
+    },
+    {
+      "role": "用户研究员",
+      "risk_level": "low",
+      "automation_percentage": 35,
+      "employment": "约10万",
+      "salary_range": "12000-30000元/月",
+      "key_factors": [
+        "AI 可辅助数据分析",
+        "但用户洞察和研究设计需要专业知识",
+        "需求持续增长"
+      ]
+    }
+  ],
+  "transition_opportunities": [
+    {
+      "direction": "高级产品经理/产品总监",
+      "applicable_roles": ["产品经理", "产品运营", "交互设计师"],
+      "demand": "high",
+      "learning_curve": "high",
+      "description": "深化产品能力，负责产品战略和团队管理"
+    },
+    {
+      "direction": "AI 产品经理",
+      "applicable_roles": ["产品经理", "产品运营"],
+      "demand": "very_high",
+      "learning_curve": "medium",
+      "description": "学习 AI 技术，设计和管理 AI 产品"
+    },
+    {
+      "direction": "设计系统专家",
+      "applicable_roles": ["UI/UX 设计师", "交互设计师"],
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "建立和维护设计系统，提升设计效率"
+    },
+    {
+      "direction": "用户体验总监",
+      "applicable_roles": ["UI/UX 设计师", "交互设计师", "用户研究员"],
+      "demand": "medium",
+      "learning_curve": "high",
+      "description": "负责整体用户体验战略和团队管理"
+    },
+    {
+      "direction": "品牌设计师/艺术指导",
+      "applicable_roles": ["平面设计师", "UI/UX 设计师"],
+      "demand": "medium",
+      "learning_curve": "high",
+      "description": "向品牌和创意方向发展"
+    },
+    {
+      "direction": "增长产品经理",
+      "applicable_roles": ["产品经理", "产品运营"],
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "专注用户增长和数据驱动产品优化"
+    }
+  ],
+  "industry_resources": [
+    {
+      "name": "产品经理课程",
+      "url": "https://www.coursera.org",
+      "type": "course",
+      "description": "学习产品管理方法论和最佳实践"
+    },
+    {
+      "name": "AI 产品经理课程",
+      "url": "https://www.deeplearning.ai",
+      "type": "course",
+      "description": "学习 AI 技术和 AI 产品设计"
+    },
+    {
+      "name": "UX 设计认证",
+      "url": "https://www.nngroup.com",
+      "type": "certification",
+      "description": "Nielsen Norman Group UX 认证"
+    },
+    {
+      "name": "Figma/Sketch 课程",
+      "url": "https://www.figma.com/resources/learn-design",
+      "type": "course",
+      "description": "学习主流设计工具"
+    }
+  ],
+  "success_stories": [
+    {
+      "role": "产品经理",
+      "background": "3年产品经验，本科学历",
+      "transition_path": "学习 AI 技术 → AI 产品经理",
+      "timeline": "10个月",
+      "outcome": "月薪从 18000 涨到 30000，负责 AI 产品线"
+    },
+    {
+      "role": "UI 设计师",
+      "background": "5年设计经验，本科学历",
+      "transition_path": "学习设计系统 → 设计系统专家",
+      "timeline": "12个月",
+      "outcome": "月薪从 15000 涨到 25000，建立公司设计系统"
+    },
+    {
+      "role": "产品运营",
+      "background": "4年运营经验，本科学历",
+      "transition_path": "学习增长方法论 → 增长产品经理",
+      "timeline": "8个月",
+      "outcome": "月薪从 12000 涨到 22000，主导增长项目"
+    }
+  ]
+}

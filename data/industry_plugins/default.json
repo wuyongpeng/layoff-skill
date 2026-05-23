@@ -1,0 +1,44 @@
+{
+  "industry_name": "通用行业",
+  "industry_code": "default",
+  "ai_impact": {
+    "overall_risk": "medium",
+    "risk_score": 6.0,
+    "trend": "stable",
+    "time_window": "3-5 years",
+    "description": "AI 对各行业的影响程度不同，建议关注具体岗位的自动化风险"
+  },
+  "affected_roles": [
+    {
+      "role": "通用职位",
+      "risk_level": "medium",
+      "automation_percentage": 50,
+      "key_factors": [
+        "重复性任务面临自动化风险",
+        "创造性和人际互动任务相对安全",
+        "建议提升不可替代技能"
+      ]
+    }
+  ],
+  "transition_opportunities": [
+    {
+      "direction": "技能提升",
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "在现有领域内提升技能，增强竞争力"
+    },
+    {
+      "direction": "跨领域转型",
+      "demand": "medium",
+      "learning_curve": "high",
+      "description": "根据个人兴趣和市场需求，转向新领域"
+    },
+    {
+      "direction": "管理岗位",
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "向管理和领导力方向发展"
+    }
+  ],
+  "industry_resources": []
+}

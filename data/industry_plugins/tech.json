@@ -1,0 +1,86 @@
+{
+  "industry_name": "互联网/科技",
+  "industry_code": "tech",
+  "ai_impact": {
+    "overall_risk": "high",
+    "risk_score": 7.5,
+    "trend": "accelerating",
+    "time_window": "2-3 years",
+    "description": "AI 正在重塑软件开发流程，但同时也创造新岗位"
+  },
+  "affected_roles": [
+    {
+      "role": "前端开发",
+      "risk_level": "medium",
+      "automation_percentage": 40,
+      "key_factors": [
+        "UI 生成工具快速发展",
+        "但复杂交互和性能优化仍需人工",
+        "向全栈和架构方向演进"
+      ]
+    },
+    {
+      "role": "后端开发",
+      "risk_level": "medium",
+      "automation_percentage": 35,
+      "key_factors": [
+        "代码生成工具提高效率",
+        "但系统设计和架构决策仍需人工",
+        "向 AI 应用开发方向演进"
+      ]
+    },
+    {
+      "role": "测试工程师",
+      "risk_level": "high",
+      "automation_percentage": 60,
+      "key_factors": [
+        "自动化测试工具成熟",
+        "AI 辅助测试用例生成",
+        "需转向测试架构和质量保障"
+      ]
+    },
+    {
+      "role": "产品经理",
+      "risk_level": "low",
+      "automation_percentage": 20,
+      "key_factors": [
+        "需求分析和决策难以自动化",
+        "但 AI 可辅助数据分析",
+        "需要更强的战略思维"
+      ]
+    }
+  ],
+  "transition_opportunities": [
+    {
+      "direction": "AI 应用开发",
+      "demand": "very_high",
+      "learning_curve": "medium",
+      "description": "将现有开发技能与 AI 能力结合，开发 AI 应用"
+    },
+    {
+      "direction": "全栈工程师",
+      "demand": "high",
+      "learning_curve": "low",
+      "description": "扩展技能栈，成为全栈开发者"
+    },
+    {
+      "direction": "技术架构师",
+      "demand": "high",
+      "learning_curve": "high",
+      "description": "向架构设计和技术决策方向发展"
+    },
+    {
+      "direction": "DevOps/SRE",
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "转向运维和可靠性工程"
+    }
+  ],
+  "industry_resources": [
+    {
+      "name": "AI 对软件开发的影响",
+      "url": "https://example.com/ai-dev-impact",
+      "type": "report"
+    }
+  ]
+}

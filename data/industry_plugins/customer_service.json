@@ -1,0 +1,77 @@
+{
+  "industry_name": "客户服务",
+  "industry_code": "customer_service",
+  "ai_impact": {
+    "overall_risk": "very_high",
+    "risk_score": 9.0,
+    "trend": "accelerating",
+    "time_window": "1-2 years",
+    "description": "AI 客服已大规模应用，传统客服岗位面临严重冲击"
+  },
+  "affected_roles": [
+    {
+      "role": "电话客服",
+      "risk_level": "very_high",
+      "automation_percentage": 80,
+      "key_factors": [
+        "语音识别和自然语言处理技术成熟",
+        "AI 客服可 24/7 工作且成本更低",
+        "仅复杂问题和情绪安抚仍需人工"
+      ]
+    },
+    {
+      "role": "在线客服",
+      "risk_level": "very_high",
+      "automation_percentage": 85,
+      "key_factors": [
+        "文本对话更易自动化",
+        "智能客服机器人已广泛部署",
+        "人工客服主要处理升级问题"
+      ]
+    },
+    {
+      "role": "客服主管",
+      "risk_level": "medium",
+      "automation_percentage": 40,
+      "key_factors": [
+        "管理和培训职能仍需人工",
+        "但管理的团队规模大幅缩减",
+        "需要转型为 AI 系统管理者"
+      ]
+    }
+  ],
+  "transition_opportunities": [
+    {
+      "direction": "AI 训练师",
+      "demand": "high",
+      "learning_curve": "low",
+      "description": "训练和优化 AI 客服系统，标注数据，改进对话质量"
+    },
+    {
+      "direction": "客户成功经理",
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "从被动响应转向主动服务，帮助客户成功使用产品"
+    },
+    {
+      "direction": "用户体验研究员",
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "利用客服经验，研究用户需求和痛点"
+    },
+    {
+      "direction": "销售/商务拓展",
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "利用沟通能力转向销售岗位"
+    }
+  ],
+  "industry_resources": [
+    {
+      "name": "客服行业 AI 影响报告",
+      "url": "https://example.com/report",
+      "type": "report",
+      "description": "详细分析 AI 对客服行业的影响"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "category_name": "零售与电商",
+  "category_code": "retail_ecommerce",
+  "description": "包含零售店员、收银员、理货员、电商客服、仓库管理员、配送协调员等岗位",
+  "ai_impact": {
+    "overall_risk": "medium_high",
+    "risk_score": 6.5,
+    "trend": "accelerating",
+    "time_window": "2-4 years",
+    "description": "自动化和无人化趋势明显，但体验服务和复杂决策仍需人工"
+  },
+  "employment_data": {
+    "total_workers": "约5000万",
+    "salary_range": "3000-15000元/月",
+    "education_requirement": "初中及以上",
+    "age_distribution": "主要集中在18-50岁"
+  },
+  "roles": [
+    {
+      "role": "零售店员",
+      "risk_level": "high",
+      "automation_percentage": 60,
+      "employment": "约2000万",
+      "salary_range": "3500-8000元/月",
+      "key_factors": [
+        "自助结账和无人店普及",
+        "但高端零售和体验服务仍需人工",
+        "向零售顾问和体验专家方向转型"
+      ]
+    },
+    {
+      "role": "收银员",
+      "risk_level": "very_high",
+      "automation_percentage": 85,
+      "employment": "约1000万",
+      "salary_range": "3000-6000元/月",
+      "key_factors": [
+        "自助收银和移动支付普及",
+        "收银工作大量被替代",
+        "需要转型到其他岗位"
+      ]
+    },
+    {
+      "role": "理货员",
+      "risk_level": "high",
+      "automation_percentage": 65,
+      "employment": "约800万",
+      "salary_range": "3500-7000元/月",
+      "key_factors": [
+        "智能货架和机器人理货普及",
+        "但复杂商品陈列仍需人工",
+        "向商品管理和陈列设计方向转型"
+      ]
+    },
+    {
+      "role": "电商客服",
+      "risk_level": "very_high",
+      "automation_percentage": 80,
+      "employment": "约500万",
+      "salary_range": "4000-10000元/月",
+      "key_factors": [
+        "AI 客服机器人普及",
+        "标准问题可自动回复",
+        "但复杂售后和情绪安抚需要人工",
+        "向客户成功和用户运营方向转型"
+      ]
+    },
+    {
+      "role": "仓库管理员",
+      "risk_level": "high",
+      "automation_percentage": 70,
+      "employment": "约500万",
+      "salary_range": "4000-10000元/月",
+      "key_factors": [
+        "智能仓储和机器人普及",
+        "但仓库管理和异常处理需要人工",
+        "向供应链管理方向转型"
+      ]
+    },
+    {
+      "role": "配送协调员",
+      "risk_level": "medium_high",
+      "automation_percentage": 60,
+      "employment": "约200万",
+      "salary_range": "5000-12000元/月",
+      "key_factors": [
+        "智能调度系统普及",
+        "但异常处理和客户沟通需要人工",
+        "向物流运营和供应链方向转型"
+      ]
+    }
+  ],
+  "transition_opportunities": [
+    {
+      "direction": "零售管理/店长",
+      "applicable_roles": ["零售店员", "理货员", "收银员"],
+      "demand": "medium",
+      "learning_curve": "low",
+      "description": "向管理岗位发展，管理门店和团队"
+    },
+    {
+      "direction": "商品管理/采购",
+      "applicable_roles": ["零售店员", "理货员", "仓库管理员"],
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "负责商品选品、采购和库存管理"
+    },
+    {
+      "direction": "供应链管理",
+      "applicable_roles": ["仓库管理员", "配送协调员", "理货员"],
+      "demand": "high",
+      "learning_curve": "high",
+      "description": "管理供应链流程，优化效率和成本"
+    },
+    {
+      "direction": "电商运营",
+      "applicable_roles": ["电商客服", "零售店员"],
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "运营电商店铺，负责选品、推广和销售"
+    },
+    {
+      "direction": "客户成功/用户运营",
+      "applicable_roles": ["电商客服", "零售店员"],
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "从被动服务转向主动运营，提升用户价值"
+    },
+    {
+      "direction": "新零售专家",
+      "applicable_roles": ["零售店员", "电商客服", "仓库管理员"],
+      "demand": "medium",
+      "learning_curve": "high",
+      "description": "学习新零售模式，整合线上线下"
+    }
+  ],
+  "industry_resources": [
+    {
+      "name": "供应链管理课程",
+      "url": "https://www.coursera.org",
+      "type": "course",
+      "description": "学习供应链管理和物流优化"
+    },
+    {
+      "name": "电商运营课程",
+      "url": "https://edu.taobao.com",
+      "type": "course",
+      "description": "淘宝大学电商运营课程"
+    },
+    {
+      "name": "零售管理认证",
+      "url": "https://www.nrf.com",
+      "type": "certification",
+      "description": "美国零售联合会认证"
+    },
+    {
+      "name": "物流师认证",
+      "url": "http://www.clpp.org.cn",
+      "type": "certification",
+      "description": "中国物流职业经理资格证书"
+    }
+  ],
+  "success_stories": [
+    {
+      "role": "零售店员",
+      "background": "5年服装店销售经验，高中学历",
+      "transition_path": "学习店铺管理 → 店长",
+      "timeline": "12个月",
+      "outcome": "月薪从 5000 涨到 10000，管理团队"
+    },
+    {
+      "role": "电商客服",
+      "background": "3年客服经验，大专学历",
+      "transition_path": "学习电商运营 → 电商运营专员",
+      "timeline": "6个月",
+      "outcome": "月薪从 6000 涨到 12000，负责店铺运营"
+    },
+    {
+      "role": "仓库管理员",
+      "background": "6年仓库经验，高中学历",
+      "transition_path": "学习供应链管理 → 供应链专员",
+      "timeline": "18个月",
+      "outcome": "月薪从 6000 涨到 12000，进入管理岗"
+    }
+  ]
+}

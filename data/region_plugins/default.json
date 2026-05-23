@@ -1,0 +1,84 @@
+{
+  "region_name": "默认地区",
+  "region_code": "default",
+  "country": "通用",
+  "city_tier": null,
+  "cities": [],
+  "policies": [
+    {
+      "name": "失业保险",
+      "type": "unemployment_insurance",
+      "description": "请查询当地政府官网了解失业保险政策",
+      "eligibility": "各地政策不同，请咨询当地社保部门",
+      "amount": "因地区而异",
+      "duration": "因地区而异",
+      "application_process": [
+        "联系当地社保部门或就业服务中心",
+        "准备身份证明和离职证明",
+        "按当地流程申请"
+      ],
+      "contact": {
+        "phone": "请查询当地政府热线",
+        "website": "请访问当地政府官网",
+        "address": "当地社保局或就业服务中心"
+      }
+    }
+  ],
+  "training_subsidies": [
+    {
+      "name": "职业培训补贴",
+      "amount": "因地区而异",
+      "eligibility": "请咨询当地就业服务部门",
+      "application_process": [
+        "查询当地职业培训政策",
+        "参加指定培训机构课程",
+        "按要求申请补贴"
+      ],
+      "contact": {
+        "phone": "请查询当地政府热线",
+        "website": "请访问当地政府官网"
+      }
+    }
+  ],
+  "employment_services": [
+    {
+      "name": "公共就业服务",
+      "services": ["职业指导", "招聘信息", "技能培训"],
+      "contact": {
+        "phone": "请查询当地政府热线",
+        "website": "请访问当地政府官网",
+        "address": "当地就业服务中心"
+      }
+    }
+  ],
+  "mental_health_resources": [
+    {
+      "name": "心理援助热线",
+      "phone": "请查询当地心理援助热线",
+      "hours": "请查询具体服务时间",
+      "services": ["情绪支持", "危机干预"]
+    }
+  ],
+  "legal_aid": [
+    {
+      "name": "法律援助",
+      "services": ["劳动纠纷咨询"],
+      "contact": {
+        "phone": "请查询当地法律援助热线",
+        "website": "请访问当地司法部门官网"
+      }
+    }
+  ],
+  "cost_of_living": {
+    "rent": "因地区而异",
+    "food": "因地区而异",
+    "transportation": "因地区而异",
+    "total_monthly": "因地区而异"
+  },
+  "job_market": {
+    "competitiveness": "medium",
+    "average_salary": "因地区和行业而异",
+    "key_industries": ["请根据当地情况调研"]
+  },
+  "notes": "由于缺少具体地区信息，以上建议为通用模式。强烈建议您自行核实当地政策和资源。"
+}

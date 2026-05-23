@@ -1,0 +1,189 @@
+{
+  "category_name": "信息技术",
+  "category_code": "information_technology",
+  "description": "包含软件开发、软件测试、运维工程师、技术支持、数据库管理、网络管理等岗位",
+  "ai_impact": {
+    "overall_risk": "medium_high",
+    "risk_score": 6.5,
+    "trend": "mixed",
+    "time_window": "3-5 years",
+    "description": "AI 辅助编程和测试快速发展，基础岗位压力增大，但高级岗位和 AI 应用开发需求增加"
+  },
+  "employment_data": {
+    "total_workers": "约500万",
+    "salary_range": "8000-40000元/月",
+    "education_requirement": "大专及以上，计算机相关专业优先",
+    "age_distribution": "主要集中在22-45岁"
+  },
+  "roles": [
+    {
+      "role": "软件开发（前端/后端/全栈）",
+      "risk_level": "medium",
+      "automation_percentage": 40,
+      "employment": "约200万",
+      "salary_range": "10000-35000元/月",
+      "key_factors": [
+        "AI 辅助编程工具（Copilot、Cursor）普及",
+        "基础 CRUD 代码可自动生成",
+        "但架构设计和复杂业务逻辑仍需人工",
+        "向 AI 应用开发和架构师方向演进"
+      ]
+    },
+    {
+      "role": "软件测试/QA",
+      "risk_level": "high",
+      "automation_percentage": 70,
+      "employment": "约80万",
+      "salary_range": "8000-20000元/月",
+      "key_factors": [
+        "自动化测试工具成熟",
+        "AI 可生成测试用例",
+        "但测试策略和探索性测试仍需人工",
+        "向测试开发和质量保障方向转型"
+      ]
+    },
+    {
+      "role": "运维工程师",
+      "risk_level": "medium_high",
+      "automation_percentage": 60,
+      "employment": "约60万",
+      "salary_range": "10000-25000元/月",
+      "key_factors": [
+        "DevOps 和自动化运维普及",
+        "基础运维工作可自动化",
+        "但架构优化和故障排查需要人工",
+        "向 SRE 和云架构师方向发展"
+      ]
+    },
+    {
+      "role": "技术支持",
+      "risk_level": "high",
+      "automation_percentage": 65,
+      "employment": "约80万",
+      "salary_range": "6000-15000元/月",
+      "key_factors": [
+        "AI 客服和知识库系统普及",
+        "常见问题可自动解决",
+        "但复杂技术问题仍需人工",
+        "向技术顾问方向转型"
+      ]
+    },
+    {
+      "role": "数据库管理员",
+      "risk_level": "medium",
+      "automation_percentage": 50,
+      "employment": "约40万",
+      "salary_range": "12000-30000元/月",
+      "key_factors": [
+        "云数据库和自动化工具普及",
+        "但性能优化和架构设计需要专业知识",
+        "向数据架构师方向发展"
+      ]
+    },
+    {
+      "role": "网络管理员",
+      "risk_level": "medium_high",
+      "automation_percentage": 55,
+      "employment": "约40万",
+      "salary_range": "8000-20000元/月",
+      "key_factors": [
+        "SDN 和自动化网络管理普及",
+        "但网络安全和架构设计仍需人工",
+        "向网络安全和云网络方向转型"
+      ]
+    }
+  ],
+  "transition_opportunities": [
+    {
+      "direction": "AI 应用开发工程师",
+      "applicable_roles": ["软件开发", "数据库管理员"],
+      "demand": "very_high",
+      "learning_curve": "medium",
+      "description": "学习 AI/ML 技术，开发 AI 应用和智能系统"
+    },
+    {
+      "direction": "架构师/技术专家",
+      "applicable_roles": ["软件开发", "运维工程师", "数据库管理员"],
+      "demand": "high",
+      "learning_curve": "high",
+      "description": "深化技术能力，设计系统架构和技术方案"
+    },
+    {
+      "direction": "DevOps/SRE 工程师",
+      "applicable_roles": ["运维工程师", "软件开发", "网络管理员"],
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "学习 DevOps 工具链，实现持续交付和稳定性保障"
+    },
+    {
+      "direction": "云计算工程师",
+      "applicable_roles": ["运维工程师", "网络管理员", "数据库管理员"],
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "学习 AWS、Azure、阿里云等云平台，成为云架构师"
+    },
+    {
+      "direction": "网络安全工程师",
+      "applicable_roles": ["网络管理员", "运维工程师", "软件开发"],
+      "demand": "high",
+      "learning_curve": "high",
+      "description": "学习安全技术，保障系统和网络安全"
+    },
+    {
+      "direction": "技术产品经理",
+      "applicable_roles": ["软件开发", "技术支持", "软件测试"],
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "利用技术背景，转向产品管理和需求分析"
+    }
+  ],
+  "industry_resources": [
+    {
+      "name": "AI/ML 课程",
+      "url": "https://www.coursera.org",
+      "type": "course",
+      "description": "Coursera 机器学习和深度学习课程"
+    },
+    {
+      "name": "AWS/Azure 认证",
+      "url": "https://aws.amazon.com/certification",
+      "type": "certification",
+      "description": "云计算平台认证，提升云技术能力"
+    },
+    {
+      "name": "CISSP 安全认证",
+      "url": "https://www.isc2.org",
+      "type": "certification",
+      "description": "国际信息系统安全认证专家"
+    },
+    {
+      "name": "Kubernetes 认证",
+      "url": "https://www.cncf.io",
+      "type": "certification",
+      "description": "云原生技术认证"
+    }
+  ],
+  "success_stories": [
+    {
+      "role": "软件测试",
+      "background": "5年测试经验，本科学历",
+      "transition_path": "学习 Python 和自动化 → 测试开发工程师",
+      "timeline": "8个月",
+      "outcome": "月薪从 12000 涨到 20000，工作更有技术含量"
+    },
+    {
+      "role": "运维工程师",
+      "background": "6年运维经验，大专学历",
+      "transition_path": "学习 Kubernetes 和云计算 → SRE 工程师",
+      "timeline": "12个月",
+      "outcome": "月薪从 15000 涨到 25000，进入大厂"
+    },
+    {
+      "role": "后端开发",
+      "background": "4年 Java 开发经验，本科学历",
+      "transition_path": "学习 AI/ML → AI 应用开发工程师",
+      "timeline": "10个月",
+      "outcome": "月薪从 18000 涨到 30000，参与前沿项目"
+    }
+  ]
+}

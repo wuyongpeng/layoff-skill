@@ -1,0 +1,385 @@
+{
+  "role_category": "客户服务",
+  "role_code": "customer_service",
+  "common_titles": ["客服专员", "客服代表", "在线客服", "电话客服", "售后客服"],
+  "paths": [
+    {
+      "path_id": "cs_to_ai_trainer",
+      "path_name": "AI 训练师/数据标注师",
+      "path_type": "adjacent_upgrade",
+      "recommendation_score": 9.0,
+      "learning_duration": "3 months",
+      "difficulty": "low",
+      "market_demand": "high",
+      "salary_range": {
+        "min": 6000,
+        "max": 12000,
+        "currency": "CNY",
+        "period": "monthly"
+      },
+      "description": "利用客服经验，训练和优化 AI 客服系统，标注对话数据，改进 AI 响应质量",
+      "transferable_skills": [
+        {
+          "skill": "对话理解能力",
+          "match_percentage": 95,
+          "how_to_transfer": "直接用于评估和优化 AI 对话质量"
+        },
+        {
+          "skill": "问题分类能力",
+          "match_percentage": 90,
+          "how_to_transfer": "用于标注和分类客户问题"
+        },
+        {
+          "skill": "产品知识",
+          "match_percentage": 85,
+          "how_to_transfer": "用于训练 AI 的产品知识库"
+        }
+      ],
+      "skill_gaps": [
+        {
+          "skill": "数据标注工具使用",
+          "importance": "high",
+          "learning_difficulty": "low",
+          "estimated_time": "1 week",
+          "learning_methods": ["在线教程", "实操练习"]
+        },
+        {
+          "skill": "AI 基础概念",
+          "importance": "medium",
+          "learning_difficulty": "low",
+          "estimated_time": "2 weeks",
+          "learning_methods": ["在线课程"]
+        }
+      ],
+      "learning_path": {
+        "phases": [
+          {
+            "phase_number": 1,
+            "phase_name": "基础入门",
+            "duration": "1 month",
+            "goals": ["了解 AI 客服工作原理", "掌握数据标注工具"],
+            "content": [
+              {
+                "topic": "AI 客服基础",
+                "resources": [
+                  {
+                    "name": "AI 客服入门课程",
+                    "type": "course",
+                    "url": "https://www.bilibili.com",
+                    "price": 0,
+                    "duration": "10 hours"
+                  }
+                ]
+              },
+              {
+                "topic": "数据标注实践",
+                "resources": [
+                  {
+                    "name": "数据标注平台实操",
+                    "type": "practice",
+                    "url": "https://www.appen.com.cn",
+                    "price": 0,
+                    "duration": "20 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "完成 100 条对话标注",
+              "理解 AI 客服的基本工作流程"
+            ]
+          },
+          {
+            "phase_number": 2,
+            "phase_name": "技能提升",
+            "duration": "1 month",
+            "goals": ["提高标注质量", "学习质量评估"],
+            "content": [
+              {
+                "topic": "高质量标注",
+                "resources": [
+                  {
+                    "name": "数据标注质量控制",
+                    "type": "course",
+                    "url": "https://example.com",
+                    "price": 99,
+                    "duration": "15 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "标注准确率达到 95%+",
+              "能够识别和修正 AI 错误"
+            ]
+          },
+          {
+            "phase_number": 3,
+            "phase_name": "求职准备",
+            "duration": "1 month",
+            "goals": ["建立作品集", "准备面试"],
+            "content": [
+              {
+                "topic": "作品集",
+                "resources": [
+                  {
+                    "name": "标注案例整理",
+                    "type": "project",
+                    "url": null,
+                    "price": 0,
+                    "duration": "20 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "整理 500+ 条高质量标注案例",
+              "准备面试常见问题"
+            ]
+          }
+        ]
+      },
+      "transition_income_sources": [
+        {
+          "type": "stepping_stone_job",
+          "description": "兼职数据标注",
+          "expected_income": "3000-5000元/月",
+          "time_commitment": "兼职（每天 2-4 小时）",
+          "platforms": ["Appen", "龙猫数据", "京东众智"]
+        }
+      ],
+      "job_search_strategy": [
+        "突出客服经验和对话理解能力",
+        "展示数据标注作品集",
+        "关注 AI 公司和大厂 AI 部门",
+        "在简历中强调'从用户视角优化 AI'",
+        "准备案例：如何发现和修正 AI 客服的问题"
+      ],
+      "success_cases": [
+        {
+          "background": "3年电商客服经验，大专学历",
+          "transition_path": "兼职数据标注 → 全职 AI 训练师",
+          "timeline": "3个月",
+          "key_decisions": [
+            "先做兼职积累经验",
+            "主动学习 AI 基础知识",
+            "整理标注案例作为作品集"
+          ],
+          "outcome": "加入 AI 创业公司，月薪 8000 元，工作强度降低"
+        }
+      ],
+      "risks": [
+        {
+          "risk": "数据标注市场竞争激烈",
+          "probability": "medium",
+          "impact": "medium",
+          "mitigation": "专注于特定领域（如电商、金融客服），成为垂直领域专家"
+        },
+        {
+          "risk": "部分标注工作也在被自动化",
+          "probability": "medium",
+          "impact": "medium",
+          "mitigation": "向质量评估和 AI 优化方向发展，而非停留在基础标注"
+        }
+      ],
+      "weight_adjustments": {
+        "age_20_30": 1.1,
+        "age_31_40": 1.0,
+        "age_41_50": 0.9,
+        "age_50_plus": 0.8,
+        "financial_buffer_0_3": 1.2,
+        "financial_buffer_4_12": 1.0,
+        "financial_buffer_13_plus": 0.9
+      }
+    },
+    {
+      "path_id": "cs_to_customer_success",
+      "path_name": "客户成功经理",
+      "path_type": "skill_recombination",
+      "recommendation_score": 8.0,
+      "learning_duration": "6 months",
+      "difficulty": "medium",
+      "market_demand": "high",
+      "salary_range": {
+        "min": 8000,
+        "max": 20000,
+        "currency": "CNY",
+        "period": "monthly"
+      },
+      "description": "从被动响应转向主动服务，帮助客户成功使用产品，提升客户满意度和续费率",
+      "transferable_skills": [
+        {
+          "skill": "客户沟通能力",
+          "match_percentage": 90,
+          "how_to_transfer": "用于主动联系客户，了解需求"
+        },
+        {
+          "skill": "问题解决能力",
+          "match_percentage": 85,
+          "how_to_transfer": "用于帮助客户解决使用问题"
+        },
+        {
+          "skill": "产品知识",
+          "match_percentage": 80,
+          "how_to_transfer": "用于指导客户最佳实践"
+        }
+      ],
+      "skill_gaps": [
+        {
+          "skill": "数据分析",
+          "importance": "high",
+          "learning_difficulty": "medium",
+          "estimated_time": "2 months",
+          "learning_methods": ["在线课程", "Excel/SQL 实操"]
+        },
+        {
+          "skill": "客户成功方法论",
+          "importance": "high",
+          "learning_difficulty": "medium",
+          "estimated_time": "1 month",
+          "learning_methods": ["书籍", "在线课程"]
+        },
+        {
+          "skill": "商业思维",
+          "importance": "medium",
+          "learning_difficulty": "medium",
+          "estimated_time": "2 months",
+          "learning_methods": ["案例学习", "实践"]
+        }
+      ],
+      "learning_path": {
+        "phases": [
+          {
+            "phase_number": 1,
+            "phase_name": "理论学习",
+            "duration": "2 months",
+            "goals": ["理解客户成功理念", "掌握基础数据分析"],
+            "content": [
+              {
+                "topic": "客户成功方法论",
+                "resources": [
+                  {
+                    "name": "《客户成功》书籍",
+                    "type": "book",
+                    "url": "https://book.douban.com",
+                    "price": 59,
+                    "duration": "20 hours"
+                  }
+                ]
+              },
+              {
+                "topic": "数据分析基础",
+                "resources": [
+                  {
+                    "name": "Excel 数据分析课程",
+                    "type": "course",
+                    "url": "https://www.coursera.org",
+                    "price": 0,
+                    "duration": "30 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "理解客户生命周期管理",
+              "能用 Excel 做基础数据分析"
+            ]
+          },
+          {
+            "phase_number": 2,
+            "phase_name": "实践积累",
+            "duration": "3 months",
+            "goals": ["建立客户成功案例", "提升商业思维"],
+            "content": [
+              {
+                "topic": "模拟项目",
+                "resources": [
+                  {
+                    "name": "客户成功案例分析",
+                    "type": "project",
+                    "url": null,
+                    "price": 0,
+                    "duration": "60 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "完成 3 个客户成功案例分析",
+              "建立客户健康度评估模型"
+            ]
+          },
+          {
+            "phase_number": 3,
+            "phase_name": "求职冲刺",
+            "duration": "1 month",
+            "goals": ["优化简历", "准备面试"],
+            "content": [
+              {
+                "topic": "面试准备",
+                "resources": [
+                  {
+                    "name": "客户成功面试题库",
+                    "type": "practice",
+                    "url": null,
+                    "price": 0,
+                    "duration": "20 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "准备 5 个 STAR 格式的故事",
+              "模拟面试 3 次"
+            ]
+          }
+        ]
+      },
+      "transition_income_sources": [
+        {
+          "type": "stepping_stone_job",
+          "description": "继续做客服，同时学习",
+          "expected_income": "5000-8000元/月",
+          "time_commitment": "全职工作 + 业余学习"
+        }
+      ],
+      "job_search_strategy": [
+        "突出主动服务意识和客户导向",
+        "展示数据分析能力（用客服数据做案例）",
+        "关注 SaaS 公司和 B2B 企业",
+        "在简历中强调'帮助客户成功'的案例",
+        "准备回答：如何从客服转型到客户成功"
+      ],
+      "success_cases": [
+        {
+          "background": "5年 SaaS 公司客服经验，本科学历",
+          "transition_path": "自学数据分析 → 内部转岗客户成功",
+          "timeline": "6个月",
+          "key_decisions": [
+            "主动学习 SQL 和数据分析",
+            "在客服岗位上主动做客户健康度分析",
+            "向上级展示分析成果，争取转岗机会"
+          ],
+          "outcome": "内部转岗成功，月薪从 7000 涨到 12000"
+        }
+      ],
+      "risks": [
+        {
+          "risk": "客户成功岗位要求较高",
+          "probability": "medium",
+          "impact": "medium",
+          "mitigation": "先从客户成功专员做起，积累经验后晋升"
+        }
+      ],
+      "weight_adjustments": {
+        "age_20_30": 1.2,
+        "age_31_40": 1.0,
+        "age_41_50": 0.8,
+        "age_50_plus": 0.5,
+        "financial_buffer_0_3": 0.7,
+        "financial_buffer_4_12": 1.0,
+        "financial_buffer_13_plus": 1.2
+      }
+    }
+  ]
+}

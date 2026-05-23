@@ -1,0 +1,331 @@
+{
+  "role_category": "翻译/本地化",
+  "role_code": "translator",
+  "common_titles": ["翻译", "译员", "本地化专员", "口译", "笔译"],
+  "paths": [
+    {
+      "path_id": "trans_to_post_editor",
+      "path_name": "AI 翻译审校/后编辑",
+      "path_type": "adjacent_upgrade",
+      "recommendation_score": 9.5,
+      "learning_duration": "2 months",
+      "difficulty": "low",
+      "market_demand": "very_high",
+      "salary_range": {
+        "min": 8000,
+        "max": 20000,
+        "currency": "CNY",
+        "period": "monthly"
+      },
+      "description": "审校和优化 AI 翻译结果，确保质量和准确性，成为 AI 时代的翻译质量把关者",
+      "transferable_skills": [
+        {
+          "skill": "双语能力",
+          "match_percentage": 100,
+          "how_to_transfer": "直接用于审校 AI 翻译结果"
+        },
+        {
+          "skill": "语言敏感度",
+          "match_percentage": 95,
+          "how_to_transfer": "识别 AI 翻译的错误和不自然之处"
+        },
+        {
+          "skill": "专业领域知识",
+          "match_percentage": 90,
+          "how_to_transfer": "确保专业术语的准确性"
+        }
+      ],
+      "skill_gaps": [
+        {
+          "skill": "AI 翻译工具使用",
+          "importance": "high",
+          "learning_difficulty": "low",
+          "estimated_time": "2 weeks",
+          "learning_methods": ["在线教程", "实操练习"]
+        },
+        {
+          "skill": "后编辑技巧",
+          "importance": "high",
+          "learning_difficulty": "low",
+          "estimated_time": "1 month",
+          "learning_methods": ["专业培训", "实践"]
+        }
+      ],
+      "learning_path": {
+        "phases": [
+          {
+            "phase_number": 1,
+            "phase_name": "工具熟悉",
+            "duration": "2 weeks",
+            "goals": ["掌握主流 AI 翻译工具", "了解后编辑流程"],
+            "content": [
+              {
+                "topic": "AI 翻译工具",
+                "resources": [
+                  {
+                    "name": "DeepL、Google Translate、ChatGPT 翻译功能",
+                    "type": "tool",
+                    "url": "https://www.deepl.com",
+                    "price": 0,
+                    "duration": "10 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "熟练使用 3 种以上 AI 翻译工具",
+              "理解 AI 翻译的常见错误类型"
+            ]
+          },
+          {
+            "phase_number": 2,
+            "phase_name": "后编辑实践",
+            "duration": "1.5 months",
+            "goals": ["提高审校效率", "建立质量标准"],
+            "content": [
+              {
+                "topic": "后编辑技巧",
+                "resources": [
+                  {
+                    "name": "ISO 18587 后编辑标准",
+                    "type": "standard",
+                    "url": "https://www.iso.org",
+                    "price": 0,
+                    "duration": "20 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "审校速度达到 3000 词/小时",
+              "建立个人质量检查清单"
+            ]
+          }
+        ]
+      },
+      "transition_income_sources": [
+        {
+          "type": "freelance",
+          "description": "在翻译平台接后编辑任务",
+          "expected_income": "5000-10000元/月",
+          "time_commitment": "兼职",
+          "platforms": ["Gengo", "Unbabel", "国内翻译公司"]
+        }
+      ],
+      "job_search_strategy": [
+        "突出翻译经验和语言能力",
+        "强调'AI 时代的质量把关者'定位",
+        "关注翻译公司和本地化服务商",
+        "在简历中展示后编辑案例",
+        "准备回答：如何提高 AI 翻译质量"
+      ],
+      "success_cases": [
+        {
+          "background": "5年英语翻译经验，本科学历",
+          "transition_path": "学习后编辑 → 加入翻译公司后编辑团队",
+          "timeline": "2个月",
+          "key_decisions": [
+            "主动学习 AI 翻译工具",
+            "在原公司内部转岗",
+            "建立后编辑作品集"
+          ],
+          "outcome": "月薪从 6000 涨到 10000，工作效率提升 3 倍"
+        }
+      ],
+      "risks": [
+        {
+          "risk": "后编辑单价可能低于传统翻译",
+          "probability": "high",
+          "impact": "medium",
+          "mitigation": "通过提高效率增加总收入，或专注高端领域"
+        }
+      ],
+      "weight_adjustments": {
+        "age_20_30": 1.2,
+        "age_31_40": 1.0,
+        "age_41_50": 0.9,
+        "age_50_plus": 0.8,
+        "financial_buffer_0_3": 1.3,
+        "financial_buffer_4_12": 1.0,
+        "financial_buffer_13_plus": 0.9
+      }
+    },
+    {
+      "path_id": "trans_to_localization_pm",
+      "path_name": "本地化项目经理",
+      "path_type": "skill_recombination",
+      "recommendation_score": 8.0,
+      "learning_duration": "6 months",
+      "difficulty": "medium",
+      "market_demand": "high",
+      "salary_range": {
+        "min": 10000,
+        "max": 25000,
+        "currency": "CNY",
+        "period": "monthly"
+      },
+      "description": "管理多语言项目，协调翻译、审校、测试等环节，成为全球化项目的指挥官",
+      "transferable_skills": [
+        {
+          "skill": "语言能力",
+          "match_percentage": 85,
+          "how_to_transfer": "用于与各语言团队沟通"
+        },
+        {
+          "skill": "翻译流程理解",
+          "match_percentage": 90,
+          "how_to_transfer": "用于优化项目流程"
+        },
+        {
+          "skill": "质量意识",
+          "match_percentage": 85,
+          "how_to_transfer": "用于质量控制和标准制定"
+        }
+      ],
+      "skill_gaps": [
+        {
+          "skill": "项目管理",
+          "importance": "high",
+          "learning_difficulty": "medium",
+          "estimated_time": "3 months",
+          "learning_methods": ["PMP 课程", "实践"]
+        },
+        {
+          "skill": "CAT 工具管理",
+          "importance": "high",
+          "learning_difficulty": "medium",
+          "estimated_time": "2 months",
+          "learning_methods": ["SDL Trados、MemoQ 培训"]
+        },
+        {
+          "skill": "商务沟通",
+          "importance": "medium",
+          "learning_difficulty": "low",
+          "estimated_time": "1 month",
+          "learning_methods": ["实践", "导师指导"]
+        }
+      ],
+      "learning_path": {
+        "phases": [
+          {
+            "phase_number": 1,
+            "phase_name": "项目管理基础",
+            "duration": "2 months",
+            "goals": ["掌握项目管理方法论", "了解本地化流程"],
+            "content": [
+              {
+                "topic": "项目管理",
+                "resources": [
+                  {
+                    "name": "PMP 入门课程",
+                    "type": "course",
+                    "url": "https://www.pmi.org",
+                    "price": 2000,
+                    "duration": "40 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "理解项目管理五大过程组",
+              "能够制定项目计划"
+            ]
+          },
+          {
+            "phase_number": 2,
+            "phase_name": "本地化工具",
+            "duration": "2 months",
+            "goals": ["掌握 CAT 工具", "了解本地化技术"],
+            "content": [
+              {
+                "topic": "CAT 工具",
+                "resources": [
+                  {
+                    "name": "SDL Trados 培训",
+                    "type": "training",
+                    "url": "https://www.sdltrados.com",
+                    "price": 3000,
+                    "duration": "30 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "能够管理翻译记忆库",
+              "能够配置项目工作流"
+            ]
+          },
+          {
+            "phase_number": 3,
+            "phase_name": "实战项目",
+            "duration": "2 months",
+            "goals": ["管理真实项目", "建立项目管理经验"],
+            "content": [
+              {
+                "topic": "项目实践",
+                "resources": [
+                  {
+                    "name": "小型本地化项目",
+                    "type": "project",
+                    "url": null,
+                    "price": 0,
+                    "duration": "60 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "独立管理 1-2 个项目",
+              "建立项目管理模板"
+            ]
+          }
+        ]
+      },
+      "transition_income_sources": [
+        {
+          "type": "stepping_stone_job",
+          "description": "先做项目协调员，积累经验",
+          "expected_income": "6000-10000元/月",
+          "time_commitment": "全职"
+        }
+      ],
+      "job_search_strategy": [
+        "突出翻译背景和项目协调能力",
+        "展示项目管理案例",
+        "关注本地化服务商和跨国企业",
+        "在简历中强调'懂语言的项目经理'",
+        "准备回答：如何管理多语言项目"
+      ],
+      "success_cases": [
+        {
+          "background": "7年翻译经验，曾参与大型项目",
+          "transition_path": "学习项目管理 → 内部转岗项目经理",
+          "timeline": "6个月",
+          "key_decisions": [
+            "考取 PMP 证书",
+            "主动承担项目协调工作",
+            "向上级争取转岗机会"
+          ],
+          "outcome": "月薪从 8000 涨到 15000，职业发展空间更大"
+        }
+      ],
+      "risks": [
+        {
+          "risk": "项目经理岗位竞争激烈",
+          "probability": "medium",
+          "impact": "medium",
+          "mitigation": "先从项目协调员做起，积累经验"
+        }
+      ],
+      "weight_adjustments": {
+        "age_20_30": 1.3,
+        "age_31_40": 1.0,
+        "age_41_50": 0.7,
+        "age_50_plus": 0.4,
+        "financial_buffer_0_3": 0.6,
+        "financial_buffer_4_12": 1.0,
+        "financial_buffer_13_plus": 1.3
+      }
+    }
+  ]
+}

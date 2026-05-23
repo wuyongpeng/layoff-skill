@@ -1,0 +1,226 @@
+{
+  "role_category": "客户服务与销售",
+  "role_code": "customer_service_sales",
+  "common_titles": ["客服专员", "客服代表", "在线客服", "电话客服", "售后客服", "电话销售", "电销", "销售代表"],
+  "paths": [
+    {
+      "path_id": "css_to_ai_trainer",
+      "path_name": "AI 训练师/数据标注师",
+      "path_type": "adjacent_upgrade",
+      "recommendation_score": 9.0,
+      "learning_duration": "3 months",
+      "difficulty": "low",
+      "market_demand": "high",
+      "salary_range": {
+        "min": 6000,
+        "max": 12000,
+        "currency": "CNY",
+        "period": "monthly"
+      },
+      "description": "利用客服经验，训练和优化 AI 客服系统，标注对话数据，改进 AI 响应质量",
+      "transferable_skills": [
+        {
+          "skill": "对话理解能力",
+          "match_percentage": 95,
+          "how_to_transfer": "直接用于评估和优化 AI 对话质量"
+        },
+        {
+          "skill": "问题分类能力",
+          "match_percentage": 90,
+          "how_to_transfer": "用于标注和分类客户问题"
+        },
+        {
+          "skill": "产品知识",
+          "match_percentage": 85,
+          "how_to_transfer": "用于训练 AI 的产品知识库"
+        }
+      ],
+      "skill_gaps": [
+        {
+          "skill": "数据标注工具使用",
+          "importance": "high",
+          "learning_difficulty": "low",
+          "estimated_time": "1 week",
+          "learning_methods": ["在线教程", "实操练习"]
+        },
+        {
+          "skill": "AI 基础概念",
+          "importance": "medium",
+          "learning_difficulty": "low",
+          "estimated_time": "2 weeks",
+          "learning_methods": ["在线课程"]
+        }
+      ],
+      "learning_path": {
+        "phases": [
+          {
+            "phase_number": 1,
+            "phase_name": "基础入门",
+            "duration": "1 month",
+            "goals": ["了解 AI 客服工作原理", "掌握数据标注工具"],
+            "content": [
+              {
+                "topic": "AI 客服基础",
+                "resources": [
+                  {
+                    "name": "AI 客服入门课程",
+                    "type": "course",
+                    "url": "https://www.bilibili.com",
+                    "price": 0,
+                    "duration": "10 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "完成 100 条对话标注",
+              "理解 AI 客服的基本工作流程"
+            ]
+          }
+        ]
+      },
+      "transition_income_sources": [
+        {
+          "type": "stepping_stone_job",
+          "description": "兼职数据标注",
+          "expected_income": "3000-5000元/月",
+          "time_commitment": "兼职（每天 2-4 小时）",
+          "platforms": ["Appen", "龙猫数据", "京东众智"]
+        }
+      ],
+      "job_search_strategy": [
+        "突出客服经验和对话理解能力",
+        "展示数据标注作品集",
+        "关注 AI 公司和大厂 AI 部门"
+      ],
+      "success_cases": [
+        {
+          "background": "3年电商客服经验，大专学历",
+          "transition_path": "兼职数据标注 → 全职 AI 训练师",
+          "timeline": "3个月",
+          "key_decisions": [
+            "先做兼职积累经验",
+            "主动学习 AI 基础知识"
+          ],
+          "outcome": "加入 AI 创业公司，月薪 8000 元"
+        }
+      ],
+      "risks": [
+        {
+          "risk": "数据标注市场竞争激烈",
+          "probability": "medium",
+          "impact": "medium",
+          "mitigation": "专注于特定领域成为垂直领域专家"
+        }
+      ],
+      "weight_adjustments": {
+        "age_20_30": 1.1,
+        "age_31_40": 1.0,
+        "age_41_50": 0.9,
+        "age_50_plus": 0.8,
+        "financial_buffer_0_3": 1.2,
+        "financial_buffer_4_12": 1.0,
+        "financial_buffer_13_plus": 0.9
+      }
+    },
+    {
+      "path_id": "css_to_customer_success",
+      "path_name": "客户成功经理",
+      "path_type": "skill_recombination",
+      "recommendation_score": 8.0,
+      "learning_duration": "6 months",
+      "difficulty": "medium",
+      "market_demand": "high",
+      "salary_range": {
+        "min": 8000,
+        "max": 20000,
+        "currency": "CNY",
+        "period": "monthly"
+      },
+      "description": "从被动响应转向主动服务，帮助客户成功使用产品",
+      "transferable_skills": [
+        {
+          "skill": "客户沟通能力",
+          "match_percentage": 90,
+          "how_to_transfer": "用于主动联系客户，了解需求"
+        }
+      ],
+      "skill_gaps": [
+        {
+          "skill": "数据分析",
+          "importance": "high",
+          "learning_difficulty": "medium",
+          "estimated_time": "2 months",
+          "learning_methods": ["在线课程", "Excel/SQL 实操"]
+        }
+      ],
+      "learning_path": {
+        "phases": [
+          {
+            "phase_number": 1,
+            "phase_name": "理论学习",
+            "duration": "2 months",
+            "goals": ["理解客户成功理念"],
+            "content": [
+              {
+                "topic": "客户成功方法论",
+                "resources": [
+                  {
+                    "name": "《客户成功》书籍",
+                    "type": "book",
+                    "url": "https://book.douban.com",
+                    "price": 59,
+                    "duration": "20 hours"
+                  }
+                ]
+              }
+            ],
+            "milestones": [
+              "理解客户生命周期管理"
+            ]
+          }
+        ]
+      },
+      "transition_income_sources": [
+        {
+          "type": "stepping_stone_job",
+          "description": "继续做客服，同时学习",
+          "expected_income": "5000-8000元/月",
+          "time_commitment": "全职工作 + 业余学习"
+        }
+      ],
+      "job_search_strategy": [
+        "突出主动服务意识",
+        "关注 SaaS 公司"
+      ],
+      "success_cases": [
+        {
+          "background": "5年客服经验",
+          "transition_path": "自学数据分析 → 内部转岗",
+          "timeline": "6个月",
+          "key_decisions": [
+            "主动学习 SQL"
+          ],
+          "outcome": "月薪从 7000 涨到 12000"
+        }
+      ],
+      "risks": [
+        {
+          "risk": "岗位要求较高",
+          "probability": "medium",
+          "impact": "medium",
+          "mitigation": "先从专员做起"
+        }
+      ],
+      "weight_adjustments": {
+        "age_20_30": 1.2,
+        "age_31_40": 1.0,
+        "age_41_50": 0.8,
+        "age_50_plus": 0.5,
+        "financial_buffer_0_3": 0.7,
+        "financial_buffer_4_12": 1.0,
+        "financial_buffer_13_plus": 1.2
+      }
+    }
+  ]
+}

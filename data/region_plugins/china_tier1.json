@@ -1,0 +1,194 @@
+{
+  "region_name": "中国一线城市",
+  "region_code": "china_tier1",
+  "country": "中国",
+  "city_tier": "一线",
+  "cities": ["北京", "上海", "广州", "深圳"],
+  "policies": [
+    {
+      "name": "失业保险金",
+      "type": "unemployment_insurance",
+      "description": "失业保险金申领，为失业人员提供基本生活保障",
+      "eligibility": "缴纳失业保险满1年，非本人意愿中断就业，已办理失业登记并有求职要求",
+      "amount": "当地最低工资标准的80%-90%（约2000-3000元/月）",
+      "duration": "最长24个月（根据缴费年限）",
+      "application_process": [
+        "携带身份证、解除劳动合同证明到社保局",
+        "填写失业保险金申领表",
+        "等待审核（7-15个工作日）",
+        "审核通过后按月发放"
+      ],
+      "contact": {
+        "phone": "12333（全国人力资源社会保障热线）",
+        "website": "http://www.mohrss.gov.cn",
+        "address": "各区社保局"
+      }
+    },
+    {
+      "name": "一次性经济补偿金",
+      "type": "severance_pay",
+      "description": "用人单位违法解除劳动合同或协商解除时应支付的补偿",
+      "eligibility": "非本人原因被解除劳动合同",
+      "amount": "工作每满1年支付1个月工资，最高不超过12个月",
+      "duration": "一次性支付",
+      "application_process": [
+        "与用人单位协商",
+        "协商不成可申请劳动仲裁",
+        "准备劳动合同、工资流水等证据"
+      ],
+      "contact": {
+        "phone": "12333",
+        "website": "当地劳动仲裁委员会",
+        "address": "各区劳动仲裁委员会"
+      }
+    }
+  ],
+  "training_subsidies": [
+    {
+      "name": "职业技能培训补贴",
+      "amount": "1000-5000元（根据培训项目和证书等级）",
+      "eligibility": "失业人员、在职低收入人员、应届毕业生",
+      "application_process": [
+        "参加政府指定培训机构的课程",
+        "完成培训并考取相应证书",
+        "携带证书、身份证、培训发票到就业服务中心申请",
+        "审核通过后发放补贴"
+      ],
+      "contact": {
+        "phone": "12333",
+        "website": "当地人社局官网"
+      }
+    },
+    {
+      "name": "创业培训补贴",
+      "amount": "1000-3000元",
+      "eligibility": "有创业意愿的失业人员",
+      "application_process": [
+        "参加创业培训课程",
+        "完成培训并通过考核",
+        "申请补贴"
+      ],
+      "contact": {
+        "phone": "12333",
+        "website": "当地人社局官网"
+      }
+    }
+  ],
+  "employment_services": [
+    {
+      "name": "公共就业服务中心",
+      "services": [
+        "免费职业指导和咨询",
+        "招聘信息发布和匹配",
+        "职业技能培训",
+        "创业指导和孵化",
+        "档案托管"
+      ],
+      "contact": {
+        "phone": "12333",
+        "website": "当地人社局官网",
+        "address": "各区就业服务中心"
+      }
+    },
+    {
+      "name": "人才市场",
+      "services": [
+        "现场招聘会",
+        "人才测评",
+        "职业规划咨询"
+      ],
+      "contact": {
+        "phone": "各地人才市场电话",
+        "website": "当地人才市场官网",
+        "address": "各区人才市场"
+      }
+    }
+  ],
+  "mental_health_resources": [
+    {
+      "name": "全国心理援助热线",
+      "phone": "400-161-9995",
+      "hours": "24小时",
+      "services": ["情绪支持", "危机干预", "心理咨询"]
+    },
+    {
+      "name": "北京心理危机研究与干预中心",
+      "phone": "010-82951332",
+      "hours": "24小时",
+      "services": ["自杀预防", "危机干预"]
+    },
+    {
+      "name": "上海心理援助热线",
+      "phone": "021-12320-5",
+      "hours": "24小时",
+      "services": ["心理咨询", "情绪支持"]
+    }
+  ],
+  "legal_aid": [
+    {
+      "name": "法律援助中心",
+      "services": [
+        "劳动纠纷咨询",
+        "劳动仲裁支持",
+        "法律文书代写",
+        "诉讼代理（符合条件）"
+      ],
+      "contact": {
+        "phone": "12348（全国法律服务热线）",
+        "website": "当地司法局官网",
+        "address": "各区法律援助中心"
+      }
+    },
+    {
+      "name": "工会法律援助",
+      "services": [
+        "工会会员免费法律咨询",
+        "劳动争议调解"
+      ],
+      "contact": {
+        "phone": "当地工会热线",
+        "website": "当地工会官网"
+      }
+    }
+  ],
+  "cost_of_living": {
+    "rent": "3000-8000元/月（单间或合租）",
+    "food": "1500-3000元/月",
+    "transportation": "200-500元/月（公共交通）",
+    "utilities": "200-400元/月",
+    "total_monthly": "5000-12000元/月（基本生活）"
+  },
+  "job_market": {
+    "competitiveness": "very_high",
+    "average_salary": "8000-20000元/月（因行业和岗位差异大）",
+    "key_industries": [
+      "互联网/科技",
+      "金融",
+      "咨询",
+      "电商",
+      "教育",
+      "医疗健康"
+    ],
+    "job_search_platforms": [
+      "BOSS直聘",
+      "拉勾网",
+      "猎聘",
+      "智联招聘",
+      "前程无忧",
+      "LinkedIn"
+    ]
+  },
+  "community_resources": [
+    {
+      "name": "职业转型互助社群",
+      "platform": "微信群/豆瓣小组",
+      "description": "与同路人交流经验，互相支持"
+    },
+    {
+      "name": "行业 Meetup",
+      "platform": "活动行/Meetup.com",
+      "description": "参加行业活动，拓展人脉"
+    }
+  ],
+  "notes": "一线城市就业机会多但竞争激烈，生活成本高。建议充分利用公共就业服务资源，积极拓展人脉网络。"
+}

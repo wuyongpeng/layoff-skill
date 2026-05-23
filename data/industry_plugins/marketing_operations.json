@@ -1,0 +1,187 @@
+{
+  "category_name": "市场营销与运营",
+  "category_code": "marketing_operations",
+  "description": "包含市场营销专员、新媒体运营、电商运营、社群运营、活动策划、SEO/SEM 专员等岗位",
+  "ai_impact": {
+    "overall_risk": "medium_high",
+    "risk_score": 6.5,
+    "trend": "accelerating",
+    "time_window": "2-4 years",
+    "description": "执行层工作部分自动化，但策略、创意和用户洞察仍需人工"
+  },
+  "employment_data": {
+    "total_workers": "约1500万",
+    "salary_range": "5000-25000元/月",
+    "education_requirement": "大专及以上",
+    "age_distribution": "主要集中在22-40岁"
+  },
+  "roles": [
+    {
+      "role": "市场营销专员（执行层）",
+      "risk_level": "high",
+      "automation_percentage": 65,
+      "employment": "约300万",
+      "salary_range": "5000-12000元/月",
+      "key_factors": [
+        "营销自动化工具普及",
+        "邮件营销、广告投放可自动化",
+        "但策略和创意仍需人工",
+        "向增长黑客和数据驱动营销转型"
+      ]
+    },
+    {
+      "role": "新媒体运营",
+      "risk_level": "medium_high",
+      "automation_percentage": 55,
+      "employment": "约400万",
+      "salary_range": "6000-15000元/月",
+      "key_factors": [
+        "AI 可生成基础内容",
+        "但选题策划和用户互动需要人工",
+        "向内容策略和社群运营方向发展"
+      ]
+    },
+    {
+      "role": "电商运营",
+      "risk_level": "medium_high",
+      "automation_percentage": 60,
+      "employment": "约500万",
+      "salary_range": "6000-20000元/月",
+      "key_factors": [
+        "智能推荐和自动化运营工具普及",
+        "但选品和促销策略需要人工",
+        "向数据分析和增长运营转型"
+      ]
+    },
+    {
+      "role": "社群运营",
+      "risk_level": "medium",
+      "automation_percentage": 45,
+      "employment": "约150万",
+      "salary_range": "5000-15000元/月",
+      "key_factors": [
+        "AI 可辅助内容发布和回复",
+        "但社群氛围和用户关系需要人工",
+        "向用户增长和社区产品方向发展"
+      ]
+    },
+    {
+      "role": "活动策划（执行）",
+      "risk_level": "medium",
+      "automation_percentage": 50,
+      "employment": "约100万",
+      "salary_range": "6000-18000元/月",
+      "key_factors": [
+        "活动管理工具普及",
+        "但创意和现场执行需要人工",
+        "向品牌营销和整合营销转型"
+      ]
+    },
+    {
+      "role": "SEO/SEM 专员",
+      "risk_level": "high",
+      "automation_percentage": 70,
+      "employment": "约50万",
+      "salary_range": "7000-18000元/月",
+      "key_factors": [
+        "AI 优化工具成熟",
+        "关键词和广告投放可自动化",
+        "但策略和效果分析需要人工",
+        "向增长营销和数据分析转型"
+      ]
+    }
+  ],
+  "transition_opportunities": [
+    {
+      "direction": "增长黑客/增长产品经理",
+      "applicable_roles": ["市场营销专员", "电商运营", "SEO/SEM 专员"],
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "学习数据分析和增长方法论，驱动用户增长"
+    },
+    {
+      "direction": "数据驱动营销专家",
+      "applicable_roles": ["市场营销专员", "电商运营", "SEO/SEM 专员"],
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "学习数据分析工具，基于数据优化营销策略"
+    },
+    {
+      "direction": "品牌策略师",
+      "applicable_roles": ["新媒体运营", "活动策划", "市场营销专员"],
+      "demand": "medium",
+      "learning_curve": "high",
+      "description": "从执行转向策略，规划品牌定位和传播"
+    },
+    {
+      "direction": "用户增长专家",
+      "applicable_roles": ["社群运营", "新媒体运营", "电商运营"],
+      "demand": "high",
+      "learning_curve": "medium",
+      "description": "专注用户获取、激活、留存和变现"
+    },
+    {
+      "direction": "营销自动化专家",
+      "applicable_roles": ["市场营销专员", "电商运营", "SEO/SEM 专员"],
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "学习 HubSpot、Marketo 等工具，实现营销自动化"
+    },
+    {
+      "direction": "内容策略师",
+      "applicable_roles": ["新媒体运营", "社群运营"],
+      "demand": "medium",
+      "learning_curve": "medium",
+      "description": "规划内容方向和内容矩阵"
+    }
+  ],
+  "industry_resources": [
+    {
+      "name": "增长黑客课程",
+      "url": "https://www.reforge.com",
+      "type": "course",
+      "description": "Reforge 增长课程，学习增长方法论"
+    },
+    {
+      "name": "Google Analytics 认证",
+      "url": "https://analytics.google.com/analytics/academy",
+      "type": "certification",
+      "description": "Google 数据分析认证"
+    },
+    {
+      "name": "HubSpot 营销认证",
+      "url": "https://academy.hubspot.com",
+      "type": "certification",
+      "description": "HubSpot 免费营销和销售认证"
+    },
+    {
+      "name": "数据分析课程",
+      "url": "https://www.coursera.org",
+      "type": "course",
+      "description": "学习 SQL、Python 等数据分析工具"
+    }
+  ],
+  "success_stories": [
+    {
+      "role": "新媒体运营",
+      "background": "3年运营经验，大专学历",
+      "transition_path": "学习数据分析 → 用户增长专家",
+      "timeline": "8个月",
+      "outcome": "月薪从 8000 涨到 15000，主导增长项目"
+    },
+    {
+      "role": "电商运营",
+      "background": "5年电商经验，本科学历",
+      "transition_path": "学习增长方法论 → 增长产品经理",
+      "timeline": "10个月",
+      "outcome": "月薪从 12000 涨到 22000，转型产品岗"
+    },
+    {
+      "role": "SEO 专员",
+      "background": "4年 SEO 经验，大专学历",
+      "transition_path": "学习数据分析和营销自动化 → 数据驱动营销专家",
+      "timeline": "6个月",
+      "outcome": "月薪从 10000 涨到 18000，成为团队核心"
+    }
+  ]
+}
