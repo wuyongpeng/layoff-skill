@@ -1,6 +1,6 @@
-# 裁员.skill (layoff-skill)
+# layoff-skill (裁员.skill)
 
-> 面向 AI 浪潮的裁员应对与职业转型助手
+> Layoff Handling & AI-era Career Transition Strategy
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://python.org)
@@ -8,55 +8,57 @@
 
 <div align="center">
 
-**当 AI 重塑职场，当裁员成为现实**  
-**我们帮你稳住当下、规划下一步、重建秩序**
+**When AI reshapes the workplace, when layoffs become reality**  
+**We help you stabilize, plan your next move, and rebuild**
 
-[快速开始](#安装) · [核心特性](#核心特性) · [使用方法](#使用方法) · [贡献指南](#贡献指南)
+[Quick Start](#installation) · [Core Features](#core-features) · [Usage](#usage) · [Contributing](#contributing)
+
+**[English](README.md)** | [中文说明](docs/lang/README_ZH.md)
 
 </div>
 
 ---
 
-## 项目概述
+## Overview
 
-**裁员.skill** 是一个面向裁员冲击与 AI 职场重构的转型助手 Skill。核心目标：
+**layoff-skill** is a career transition assistant designed for layoff impact and AI workplace restructuring. Core objectives:
 
-- 帮助用户**稳住当下**（情绪安抚、现金流止血、本地资源对接）
-- 规划**下一步职业路径**（风险诊断、可迁移技能评估、转型方向推荐）
-- 逐步**重建职业与生活秩序**（30 天行动计划、社群连接、成功案例库）
+- Help users **stabilize the present** (emotional support, cash flow management, local resource connection)
+- Plan **next career steps** (risk diagnosis, transferable skills assessment, transition direction recommendations)
+- Gradually **rebuild career and life order** (30-day action plan, community connection, success case library)
 
-## 核心特性
+## Core Features
 
-### 🎯 最小必要画像
-- 仅 4 项必填信息（岗位、行业、地区、状态）
-- 尊重隐私，不强制收集敏感信息
-- 性别不作为核心分流条件
+### 🎯 Minimal Essential Profile
+- Only 4 required fields (job title, industry, region, status)
+- Privacy-respecting, no forced collection of sensitive information
+- Gender not used as a core routing criterion
 
-### 📊 双轴风险诊断
-- **风险暴露**：岗位被 AI 重塑的可能性
-- **行动紧迫度**：失业状态、现金流、家庭负担
-- 3×3 矩阵精准定位，避免单一评级的粗糙
+### 📊 Dual-Axis Risk Diagnosis
+- **Risk Exposure**: Likelihood of job being reshaped by AI
+- **Action Urgency**: Unemployment status, cash flow, family burden
+- 3×3 matrix for precise positioning, avoiding crude single ratings
 
-### 🔌 插件化架构
-- **行业插件**：互联网、零售、客服、翻译、行政等
-- **地区插件**：中国（一线/新一线/二三线）、美国、德国、新加坡
-- **转型路径插件**：邻近升级、技能重组、全新赛道
+### 🔌 Plugin Architecture
+- **Industry Plugins**: Tech, retail, customer service, translation, administration, etc.
+- **Region Plugins**: China (Tier 1/New Tier 1/Tier 2-3), US, Germany, Singapore
+- **Transition Path Plugins**: Adjacent upgrade, skill recombination, new track
 
-### 📝 分级输出模式
-- **轻量模式**：情绪焦虑时，1 条路径 + 今日 3 件事
-- **标准模式**：2 条路径对比 + 30 天行动计划
-- **深度模式**：完整分析 + 预算建议 + 职业叙事模板
+### 📝 Tiered Output Modes
+- **Light Mode**: When emotionally anxious, 1 path + today's 3 tasks
+- **Standard Mode**: 2 path comparison + 30-day action plan
+- **Deep Mode**: Complete analysis + budget advice + career narrative template
 
-## 安装
+## Installation
 
 ### Claude Code
 
 ```bash
-# 安装到当前项目（在 git 仓库根目录运行）
+# Install to current project (run in git repo root)
 mkdir -p .claude/skills
 git clone https://github.com/yourusername/layoff-skill .claude/skills/layoff-skill
 
-# 或全局安装（所有项目可用）
+# Or install globally (available to all projects)
 git clone https://github.com/yourusername/layoff-skill ~/.claude/skills/layoff-skill
 ```
 
@@ -67,120 +69,138 @@ mkdir -p ~/.kiro/skills
 git clone https://github.com/yourusername/layoff-skill ~/.kiro/skills/layoff-skill
 ```
 
-### 依赖安装
+### Dependencies
 
 ```bash
 pip3 install -r requirements.txt
 ```
 
-## 使用方法
+## Usage
 
-在 Claude Code 或 Kiro 中输入：
+In Claude Code or Kiro, type:
 
 ```
 /layoff-skill
 ```
 
-按照提示回答问题，系统将：
-1. 确认输出模式（轻量/标准/深度）
-2. 采集最小必要画像（≤8 问）
-3. 进行双轴风险诊断
-4. 匹配转型路径
-5. 生成个性化行动计划
+Follow the prompts to answer questions. The system will:
+1. Confirm output mode (light/standard/deep)
+2. Collect minimal essential profile (≤8 questions)
+3. Perform dual-axis risk diagnosis
+4. Match transition paths
+5. Generate personalized action plan
 
-## 项目结构
+## Project Structure
 
 ```
 layoff-skill/
-├── SKILL.md                    # 唯一入口（YAML frontmatter + Markdown）
+├── SKILL.md                    # Single entry point (YAML frontmatter + Markdown)
 ├── README.md
+├── CHANGELOG.md
 ├── LICENSE
 ├── requirements.txt
-├── scripts/                    # 确定性任务脚本
-│   ├── risk_assessor.py       # 双轴风险诊断
-│   └── path_ranker.py         # 转型路径匹配与排序
-├── templates/                  # 对话/输出模板
-│   ├── intake_minimal.md      # 最小必要画像采集
-│   ├── action_plan_template.md # 行动计划模板
-│   ├── report_light.md        # 轻量模式报告
-│   ├── report_standard.md     # 标准模式报告
-│   └── report_deep.md         # 深度模式报告
-├── references/                 # 长文档（按需加载）
-│   ├── plugin_schema.md       # 插件数据格式规范
-│   └── disclaimer_full.md     # 完整免责声明
-└── data/                       # 插件数据
-    ├── industry_impact.csv    # 行业 AI 影响度数据
-    ├── industry_plugins/      # 行业插件
-    │   ├── tech.json
-    │   ├── retail.json
+├── scripts/                    # Deterministic task scripts
+│   ├── risk_assessor.py       # Dual-axis risk diagnosis
+│   ├── path_ranker.py         # Transition path matching & ranking
+│   └── test_system.py         # System test script
+├── templates/                  # Conversation/output templates
+│   ├── intake_minimal.md      # Minimal essential profile collection
+│   ├── action_plan_template.md # Action plan template
+│   ├── report_light.md        # Light mode report
+│   ├── report_standard.md     # Standard mode report
+│   └── report_deep.md         # Deep mode report
+├── references/                 # Long documents (load on demand)
+│   ├── plugin_schema.md       # Plugin data format specification
+│   └── disclaimer_full.md     # Full disclaimer
+├── docs/                       # Project documentation
+│   ├── lang/                  # Multi-language documentation
+│   │   └── README_ZH.md       # Chinese documentation
+│   ├── PROJECT_SUMMARY.md     # Project summary
+│   ├── QUICKSTART.md          # Quick start guide
+│   ├── INDUSTRY_GROUPING_STRATEGY.md  # Industry grouping strategy
+│   ├── INDUSTRY_EXPANSION_STATUS.md   # Industry expansion status
+│   ├── INDUSTRY_EXPANSION_PLAN.md     # Industry expansion plan
+│   ├── INDUSTRY_PLUGINS_COMPLETE.md   # Industry plugins completion status
+│   ├── GROUPING_REFACTOR_COMPLETE.md  # Grouping refactor completion report
+│   ├── RENAME_COMPLETE.md     # Rename completion report
+│   └── VERIFICATION_REPORT.md # Verification report
+└── data/                       # Plugin data
+    ├── industry_impact.csv    # Industry AI impact data
+    ├── industry_plugins/      # Industry plugins (16 total)
+    │   ├── accounting_basic.json
+    │   ├── content_media.json
     │   ├── customer_service.json
-    │   ├── translation.json
-    │   ├── administrative.json
-    │   └── default.json
-    ├── region_plugins/        # 地区插件
+    │   ├── customer_service_sales.json
+    │   ├── data_entry.json
     │   ├── default.json
-    │   ├── china_tier1.json
-    │   ├── china_new_tier1.json
-    │   ├── china_tier2_3.json
-    │   ├── us_national.json
-    │   ├── de_national.json
-    │   └── sg_national.json
-    └── transition_paths/      # 转型路径插件
-        ├── software_dev.json
-        ├── frontend_dev.json
+    │   ├── education_training.json
+    │   ├── finance_accounting.json
+    │   ├── hr_legal.json
+    │   ├── information_technology.json
+    │   ├── marketing_operations.json
+    │   ├── office_administrative.json
+    │   ├── product_design.json
+    │   ├── retail_ecommerce.json
+    │   ├── tech.json
+    │   └── translation.json
+    ├── region_plugins/        # Region plugins
+    │   ├── default.json
+    │   └── china_tier1.json
+    └── transition_paths/      # Transition path plugins
         ├── customer_service.json
-        ├── translator.json
-        └── administrative.json
+        ├── customer_service_sales.json
+        ├── software_dev.json
+        └── translator.json
 ```
 
-## 设计原则
+## Design Principles
 
-### 产品稳健性
-- **不做什么**：不替代法律/心理咨询、不基于性别做核心分流、不强制收集敏感信息
-- **失败降级**：插件缺失时使用默认值，情绪高危时立即输出援助热线
-- **边界清晰**：所有建议均为信息参考，用户需独立决策
+### Product Robustness
+- **What we don't do**: Not a substitute for legal/psychological counseling, no core routing based on gender, no forced collection of sensitive information
+- **Graceful degradation**: Use default values when plugins are missing, immediately output crisis hotlines when emotional risk is high
+- **Clear boundaries**: All recommendations are informational references, users must make independent decisions
 
-### 技术架构
-- **渐进式加载**：AI 先读 `SKILL.md` 的 `name` + `description`，触发后加载正文
-- **插件化收敛**：MVP 仅三个核心插件（行业、地区、转型路径），避免维护爆炸
-- **规则模块**：年龄、财务等维度用权重参数实现，不拆成大量 JSON
+### Technical Architecture
+- **Progressive loading**: AI first reads `SKILL.md`'s `name` + `description`, loads full content when triggered
+- **Plugin convergence**: MVP has only three core plugins (industry, region, transition path), avoiding maintenance explosion
+- **Rule modules**: Age, financial, and other dimensions implemented with weight parameters, not split into numerous JSONs
 
-## 贡献指南
+## Contributing
 
-欢迎社区贡献新的插件数据！
+Community contributions of new plugin data are welcome!
 
-### 贡献流程
-1. Fork 本仓库
-2. 在 `data/` 对应目录下新增或修改文件
-3. 参考 `references/plugin_schema.md` 确保格式正确
-4. 提交 Pull Request
+### Contribution Process
+1. Fork this repository
+2. Add or modify files in the corresponding `data/` directory
+3. Refer to `references/plugin_schema.md` to ensure correct format
+4. Submit a Pull Request
 
-### 插件类型
-- **行业插件**：新增行业的 AI 影响分析和转型建议
-- **地区插件**：新增国家/地区的政策资源和本地化信息
-- **转型路径插件**：新增岗位的转型路径和学习资源
+### Plugin Types
+- **Industry Plugins**: AI impact analysis and transition recommendations for new industries
+- **Region Plugins**: Policy resources and localized information for new countries/regions
+- **Transition Path Plugins**: Transition paths and learning resources for new job roles
 
-## 边界声明
+## Disclaimer
 
-- 本 Skill **不替代**法律意见或心理咨询服务
-- 本 Skill **不基于性别、年龄等人口属性做歧视性推荐**
-- 所有建议均为信息与行动参考，用户需结合自身情况独立决策
+- This Skill **does not replace** legal advice or psychological counseling services
+- This Skill **does not make discriminatory recommendations based on gender, age, or other demographic attributes**
+- All recommendations are informational and action references; users must make independent decisions based on their own circumstances
 
-## 许可证
+## License
 
-MIT License © 裁员.skill Team
+MIT License © layoff-skill Team
 
-## 致谢
+## Acknowledgments
 
-本项目参考了 [colleague-skill](https://github.com/titanwings/colleague-skill) 的架构设计，遵循 [AgentSkills](https://agentskills.io) 开放标准。
+This project references the architectural design of [colleague-skill](https://github.com/titanwings/colleague-skill) and follows the [AgentSkills](https://agentskills.io) open standard.
 
 ---
 
 <div align="center">
 
-**裁员.skill** - 当 AI 重塑职场，当裁员成为现实，我们帮你重新出发
+**layoff-skill** - When AI reshapes the workplace, when layoffs become reality, we help you start anew
 
-同事走了？用 [同事.skill](https://github.com/titanwings/colleague-skill) 留住 TA  
-被裁员了？用 **裁员.skill** 重新出发
+Colleague left? Use [colleague-skill](https://github.com/titanwings/colleague-skill) to preserve their knowledge  
+Got laid off? Use **layoff-skill** to start anew
 
 </div>
