@@ -7,7 +7,9 @@ Path Ranker - 转型路径匹配与排序模块
 
 import json
 from pathlib import Path
-from typing import Dict, List, Tuple
+from typing import Dict, List
+
+from taxonomy import DEFAULT_CODE, iter_transition_path_codes, resolve_profile_category
 
 
 class PathRanker:
@@ -16,30 +18,37 @@ class PathRanker:
     def __init__(self, data_dir: str = "data"):
         self.data_dir = Path(data_dir)
     
-    def load_transition_paths(self, role_category: str) -> Dict:
+    def load_transition_paths(self, role_category: str, role: str = "") -> Dict:
         """
         加载转型路径数据
         
         Args:
             role_category: 岗位大类代码
+            role: 用户岗位名称，用于精细 fallback
             
         Returns:
             转型路径数据
         """
-        path_file = self.data_dir / "transition_paths" / f"{role_category}.json"
-        
-        if path_file.exists():
-            with open(path_file, 'r', encoding='utf-8') as f:
-                return json.load(f)
-        else:
-            # 返回默认数据
-            return self._get_default_paths()
+        for path_code in iter_transition_path_codes(role_category, role):
+            path_file = self.data_dir / "transition_paths" / f"{path_code}.json"
+
+            if path_file.exists():
+                with open(path_file, 'r', encoding='utf-8') as f:
+                    paths_data = json.load(f)
+                    paths_data['_source_path_code'] = path_code
+                    paths_data['_requested_role_category'] = role_category
+                    return paths_data
+
+        # 返回默认数据
+        return self._get_default_paths(role_category)
     
-    def _get_default_paths(self) -> Dict:
+    def _get_default_paths(self, role_category: str = DEFAULT_CODE) -> Dict:
         """返回默认转型路径"""
         return {
             'role_category': '通用',
             'role_code': 'default',
+            '_source_path_code': 'default',
+            '_requested_role_category': role_category,
             'paths': [
                 {
                     'path_id': 'default_upskill',
@@ -99,11 +108,12 @@ class PathRanker:
         """
         # 确定岗位大类
         role = user_profile.get('role', '')
-        role_category = self._map_role_to_category(role)
+        role_category = self._resolve_role_category(user_profile)
         
         # 加载转型路径
-        paths_data = self.load_transition_paths(role_category)
+        paths_data = self.load_transition_paths(role_category, role)
         paths = paths_data.get('paths', [])
+        source_path_code = paths_data.get('_source_path_code', 'default')
         
         # 计算每条路径的调整后评分
         scored_paths = []
@@ -111,6 +121,8 @@ class PathRanker:
             adjusted_score = self.calculate_path_score(path, user_profile)
             path_with_score = path.copy()
             path_with_score['adjusted_score'] = adjusted_score
+            path_with_score['_role_category'] = role_category
+            path_with_score['_source_path_code'] = source_path_code
             scored_paths.append(path_with_score)
         
         # 按评分排序
@@ -129,50 +141,14 @@ class PathRanker:
         Returns:
             岗位大类代码
         """
-        role_lower = role.lower()
-        
-        # 办公与行政支持
-        if any(kw in role_lower for kw in ['数据录入', '文员', '行政', '档案', '前台', '秘书', '助理', 'clerk', 'administrative', 'receptionist']):
-            return 'office_administrative'
-        
-        # 客户服务与销售
-        elif any(kw in role_lower for kw in ['客服', '销售', '呼叫', '电销', 'customer service', 'sales', 'support']):
-            return 'customer_service_sales'
-        
-        # 财务与会计
-        elif any(kw in role_lower for kw in ['会计', '出纳', '财务', 'accounting', 'finance', 'bookkeeper']):
-            return 'finance_accounting'
-        
-        # 内容与媒体
-        elif any(kw in role_lower for kw in ['翻译', '编辑', '审核', '标注', '图像', '视频', 'translator', 'editor', 'content']):
-            return 'content_media'
-        
-        # 信息技术
-        elif any(kw in role_lower for kw in ['开发', '工程师', '测试', '运维', 'developer', 'engineer', 'qa', 'devops']):
-            return 'information_technology'
-        
-        # 市场营销与运营
-        elif any(kw in role_lower for kw in ['营销', '运营', '推广', 'marketing', 'operations', 'seo', 'sem']):
-            return 'marketing_operations'
-        
-        # 人力资源与法律
-        elif any(kw in role_lower for kw in ['人力', '招聘', '人事', '法律', 'hr', 'legal', 'recruitment']):
-            return 'hr_legal'
-        
-        # 教育与培训
-        elif any(kw in role_lower for kw in ['教师', '培训', '教育', 'teacher', 'trainer', 'education']):
-            return 'education_training'
-        
-        # 零售与电商
-        elif any(kw in role_lower for kw in ['零售', '电商', '店员', '收银', 'retail', 'ecommerce', 'cashier']):
-            return 'retail_ecommerce'
-        
-        # 产品与设计
-        elif any(kw in role_lower for kw in ['产品', '设计', 'product', 'design', 'ui', 'ux']):
-            return 'product_design'
-        
-        else:
-            return 'default'
+        return resolve_profile_category(role)
+
+    def _resolve_role_category(self, user_profile: Dict) -> str:
+        """根据岗位优先、行业兜底的方式确定大类。"""
+        return resolve_profile_category(
+            role=user_profile.get('role', ''),
+            industry=user_profile.get('industry', DEFAULT_CODE)
+        )
     
     def generate_path_report(self, user_profile: Dict, output_mode: str = 'standard') -> Dict:
         """
@@ -194,9 +170,13 @@ class PathRanker:
         
         # 获取排序后的路径
         ranked_paths = self.rank_paths(user_profile, max_paths)
+        role_category = self._resolve_role_category(user_profile)
+        source_path_code = ranked_paths[0].get('_source_path_code', 'default') if ranked_paths else 'default'
         
         return {
             'output_mode': output_mode,
+            'role_category': role_category,
+            'source_path_code': source_path_code,
             'paths': ranked_paths,
             'total_available': len(ranked_paths)
         }

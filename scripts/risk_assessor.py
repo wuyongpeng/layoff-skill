@@ -5,10 +5,11 @@ Risk Assessor - 双轴风险诊断模块
 评估用户的风险暴露和行动紧迫度
 """
 
-import json
 import csv
 from pathlib import Path
 from typing import Dict, Tuple
+
+from taxonomy import DEFAULT_CODE, normalize_code, resolve_profile_category
 
 
 class RiskAssessor:
@@ -45,8 +46,13 @@ class RiskAssessor:
         Returns:
             (风险等级, 风险评分, 详细因素)
         """
-        industry = user_profile.get('industry', 'default')
         role = user_profile.get('role', '')
+        industry = normalize_code(user_profile.get('industry', DEFAULT_CODE))
+
+        if industry not in self.industry_impact:
+            role_based_industry = resolve_profile_category(role, industry)
+            if role_based_industry in self.industry_impact:
+                industry = role_based_industry
         
         # 获取行业基础风险
         industry_data = self.industry_impact.get(industry, {
@@ -72,6 +78,7 @@ class RiskAssessor:
             risk_level = "low"
         
         factors = {
+            'industry_code': industry,
             'industry_impact': industry_data,
             'task_analysis': task_factors,
             'final_score': final_score
@@ -87,8 +94,15 @@ class RiskAssessor:
         实际应用中应基于更详细的岗位数据库
         """
         # 简化的关键词匹配
-        high_risk_keywords = ['客服', '翻译', '数据录入', '文员', '行政']
-        medium_risk_keywords = ['开发', '设计', '运营', '销售']
+        high_risk_keywords = [
+            '客服', '翻译', '数据录入', '文员', '行政', '电销', '出纳',
+            '审核', '标注', 'clerk', 'receptionist', 'translator'
+        ]
+        medium_risk_keywords = [
+            '开发', '设计', '运营', '销售', '会计', '财务', '测试', '运维',
+            'developer', 'designer', 'operations', 'sales', 'accounting',
+            'finance', 'qa', 'devops'
+        ]
         
         role_lower = role.lower()
         
